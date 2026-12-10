@@ -1,69 +1,109 @@
-> ⚠️ **DEPRECATED / 已作废（2026-12-11）**
->
-> 本 skill 的参数与规则基于早期理解，与后来沉淀的 **案例库 + 工程补丁** 不一致，结论会出错。
-> 正确来源：本地仓库 `powder-equipment-selector` 的 `models select`（`case-base.json` + `equipment-features.json` + `manual-docx-models.json`）。
-> **不要安装、不要引用。**
-
 # workbuddy-powder-skill
 
-WorkBuddy 粉体设备选型 Skill。装上之后，AI 能按七步法给设备选型结论：**一个具体型号 + 一句差在哪**。
+粉体设备选型 Skill（2026-12-11 重构版）。
 
-## 内容
+这版不再用旧的“七步法硬推”，而是改成：
 
-```
+- **十维度打标签**
+- **三段式推理**（打标签 → 预分配族 → 定档）
+- **案例库 + 规则双引擎**
+- **显式权重**（相似度、排序、阈值全部写明）
+
+仓库目标不是做报价器，而是把已经验证过的**推理规则、推理权重、案例校准逻辑**打包成可复用 skill。
+
+## 目录
+
+```text
 powder-selector/
-├── SKILL.md                        七步法主流程
+├── SKILL.md
 └── references/
-    ├── equipment-capability.md     25 族能力/硬度/资格/成本档
-    ├── models.md                   332 条型号参数
-    ├── selection-rules.md          比能量、口径换算、反模式
-    ├── cases.md                    11 个案例 + 7 条被推翻的判断
-    └── process-routes.md           湿法/低温干燥两条工艺路线
+    ├── selection-dimensions.md   十维度与三段式流程
+    ├── reasoning-weights.md      相似度权重、阈值、排序优先级
+    ├── selection-rules.md        当前生效的规则总表
+    ├── case-base.json            16 条工程确认案例（机器可读）
+    ├── cases.md                  案例摘要（人读）
+    ├── equipment-capability.md   设备族能力与排除表
+    ├── models.md                 型号库摘要
+    └── process-routes.md         工艺路线补充
 ```
 
-## 能回答什么
+## 当前框架
 
-- 这个物料该用什么设备？（给型号）
-- 这个产量要多大的机器？
-- 选型对不对？（例如"MQW10/20/40 对应 50/100/200 kg/h 合不合适"）
-- 磨到某个粒度要多少功率？
-- 要不要防爆 / 惰性气体 / 陶瓷内衬？
+### 第一段：十维度打标签
+1. 物料类别
+2. 目标粒度与口径
+3. 产量与工况
+4. 密度
+5. 硬度
+6. 特殊物性
+7. 配置要求
+8. 原料状态
+9. 成本档
+10. 行业惯例与主力机型
 
-## 安装
+### 第二段：预分配族
+- 类别定默认族
+- 粒度砍掉做不到的
+- 硬度砍掉超限的
+- 物性砍掉机理冲突的
+- 配置要求砍掉满足不了的
 
-### 方式一：GitHub 源（如果国内版支持）
+### 第三段：定档
+- 气流磨按 `den / 2.7` 做密度折算
+- 选 **cap_max 最小但能覆盖需求** 的型号
+- 同条件优先低成本档
+- 命中案例时，案例答案覆盖排序
 
-在 WorkBuddy 的「技能」里选「从 GitHub 安装」，填：
+## 盲测结果（16 条工程确认案例）
 
-```
-https://github.com/3698688050-pixel/workbuddy-powder-skill
-```
+| 模式 | 型号级 | 族级 |
+|---|---:|---:|
+| 纯规则（1~9 维） | 19% | 38% |
+| 全量（1~10 维） | 56% | 100% |
 
-### 方式二：手动导入
+结论很清楚：
 
-1. 下载本仓库
-2. 把 `powder-selector/` 整个目录复制到 WorkBuddy 的技能目录
-3. 重启 WorkBuddy
-4. 在技能列表里确认 `powder-equipment-selector` 已启用
+- **规则负责“能不能”**
+- **案例决定“用哪个”**
+
+## 适用范围
+
+适合回答：
+- 这个物料该用什么设备
+- 某个产量该上多大型号
+- 粒度、产能、纯度、防爆这些约束会把哪些族排掉
+- 现有选型是否明显偏大、偏小、偏贵
+
+不适合：
+- 商务报价
+- 交期承诺
+- 非手册范围的定制结构设计
 
 ## 数据来源
 
-- 《员工培训手册》第三章 26 张技术参数表（docx 原生解析，非 OCR）
-- 第十四章实验室设备、各章「设备特点」段
-- 工程/商务确认的 12 条补丁（成本档、蒸汽磨门槛、陶瓷球磨加长、专家 override 等）
-- 11 个已定案案例
+- `powder-equipment-selector` 本地规则与案例库
+- `case-base.json` 16 条工程确认案例
+- `equipment-features.json` 的设备能力、成本档、单机补丁
+- 手册 docx 抽取的型号参数
 
-## 已知缺口
+## 安装
 
-| 缺什么 | 影响 |
-|---|---|
-| CSM 四族（V/H/VD/HJ）产能 | 任何产能核算只能给"需工程确认" |
-| 石臼磨参数 | 湿法方案无法算账 |
-| 硬碳/生物质碳实测能耗 | 只能套通用区间 20~60 kWh/t |
-| D100→D97 换算系数 | 靠经验 |
+### GitHub 安装
 
-这些地方 AI 会明确说"手册没给"，不会编。
+```text
+https://github.com/3698688050-pixel/workbuddy-powder-skill
+```
 
-## 改规则
+### 手动导入
 
-`references/` 里全是 Markdown 表格，改完 push 即可。SKILL.md 里的七步顺序不建议动——那是 12 条补丁迭代出来的。
+把 `powder-selector/` 整个目录复制到技能目录后重启宿主。
+
+## 注意
+
+这个 skill 现在是**规则包 + 权重包 + 案例包**。
+
+如果后续规则更新，只要同步这几个文件：
+- `references/selection-dimensions.md`
+- `references/reasoning-weights.md`
+- `references/selection-rules.md`
+- `references/case-base.json`
