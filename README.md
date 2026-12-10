@@ -1,3 +1,9 @@
+> ⚠️ **DEPRECATED / 已作废（2026-12-11）**
+>
+> 本 skill 的参数与规则基于早期理解，与后来沉淀的 **案例库 + 工程补丁** 不一致，结论会出错。
+> 正确来源：本地仓库 `powder-equipment-selector` 的 `models select`（`case-base.json` + `equipment-features.json` + `manual-docx-models.json`）。
+> **不要安装、不要引用。**
+
 # workbuddy-powder-skill
 
 WorkBuddy 粉体设备选型 Skill。装上之后，AI 能按七步法给设备选型结论：**一个具体型号 + 一句差在哪**。
