@@ -1,0 +1,1014 @@
+{
+ "meta": {
+  "source": "员工培训手册.docx",
+  "lines": "行号对应 %APPDATA%\\com.sag.desktop\\.sag-converted\\f909168e.../员工培训手册.docx.md",
+  "semantics": {
+   "standard": "标配，手册写明自带",
+   "optional": "可选配置，需在技术协议里明确写出（多数是「可选用/可升级」）",
+   "none": "手册未提，视为不支持",
+   "unknown": "手册没有该设备的特性段"
+  },
+  "why": "选型第一步是硬过滤：物料怕什么，设备能不能接住。这些条件不在参数表里，只在特点段。"
+ },
+ "expert_overrides": [
+  {
+   "id": "EO1",
+   "scope": "hardness",
+   "claim": "莫氏硬度 ≥9 的超硬物料（金刚石等）优先气流磨；手册「硬度 9 以下」的限制不适用于自磨式气流磨",
+   "applies_to": [
+    "流化床气流磨",
+    "圆盘式气流磨"
+   ],
+   "basis": "领导/专家口述 2026-12-10：『这么硬只能用气流磨』",
+   "conflicts_with": "手册 L790/L850/L937/L995 写「适用于莫氏硬度 9 以下」",
+   "confidence": "expert"
+  },
+  {
+   "id": "EO2",
+   "scope": "feed_size",
+   "claim": "粗进料（40~45 目 = 355~425 µm）气流磨反而好磨；前提是入料能流化且不超过设备入料上限",
+   "applies_to": [
+    "流化床气流磨",
+    "圆盘式气流磨"
+   ],
+   "basis": "领导/专家口述 2026-12-10：『这么粗，气流磨很好磨』",
+   "confidence": "expert"
+  }
+ ],
+ "hardness_exceptions": {
+  "流化床气流磨": "EO1",
+  "圆盘式气流磨": "EO1"
+ },
+ "family_hardness_max_mohs": {
+  "雷蒙磨(悬辊磨)": 7,
+  "流化床气流磨": 9,
+  "圆盘式气流磨": 9,
+  "药用圆盘式气流磨": 9,
+  "机械粉碎(空气分级磨)": 5,
+  "转子磨/蜂巢磨": 3,
+  "振动磨": 9,
+  "实验室设备": 9,
+  "MQPW": 7
+ },
+ "family_hardness_note": "各族手册明写的莫氏硬度上限：流化床 L790/L850（9）、圆盘式 L937/L995（9）、MQPW L1087（7）、CSM L1430/L1493/L1547（5）、ULM 转子磨 L2110（3）、振动磨 L2166（9）、三合一 L2604（9）、MZ03 L2678（9）。未列入的族 = 手册没写上限（unknown，不当淘汰依据）。另 L6013：「莫氏硬度 5 级以上的物料不建议使用机械粉碎机」。",
+ "traits_exclude": {
+  "heat_sensitive": [
+   "锤式磨",
+   "针盘磨",
+   "球磨分级线"
+  ],
+  "sticky": [
+   "锤式磨"
+  ],
+  "fibrous": [
+   "锤式磨",
+   "流化床气流磨",
+   "圆盘式气流磨"
+  ],
+  "no_iron": [
+   "机械粉碎(空气分级磨)",
+   "锤式磨",
+   "针盘磨",
+   "振动磨",
+   "球磨分级线",
+   "蒸汽动能磨"
+  ]
+ },
+ "traits_note": "来自 v2/data/rules.json 的 X3/X4/X5/X2：物料特性直接排除整族。heat_sensitive 依据是「机械类温升 40-60℃，热敏物料会变色/软化」。依此类推：no_iron 排除金属磨损机理占主导的族（陶瓷内衬只能解决衬板，分级轮/管道/除尘器仍接触）。",
+ "family_cost": {
+  "雷蒙磨(悬辊磨)": {
+   "tier": 0,
+   "air": "风机，无高压气源",
+   "kw_per_m3min": 0,
+   "price_cny_hint": "5R 本体约 35 万"
+  },
+  "note": "tier 1 = 无高压气源，风机即可；tier 2 = 需 0.6~1 MPa 空压机（气耗×6~7 kW/(m³/min)）；tier 3 = 需蒸汽锅炉。选型时：能满足工艺要求就优先低 tier。",
+  "机械粉碎(空气分级磨)": {
+   "tier": 1,
+   "air": "低压风机",
+   "kw_per_m3min": 0
+  },
+  "振动磨": {
+   "tier": 1,
+   "air": "无",
+   "kw_per_m3min": 0
+  },
+  "针盘磨": {
+   "tier": 1,
+   "air": "低压风机",
+   "kw_per_m3min": 0
+  },
+  "锤式磨": {
+   "tier": 1,
+   "air": "低压风机",
+   "kw_per_m3min": 0
+  },
+  "三辊磨": {
+   "tier": 1,
+   "air": "无",
+   "kw_per_m3min": 0
+  },
+  "球磨分级线": {
+   "tier": 1,
+   "air": "低压风机",
+   "kw_per_m3min": 0
+  },
+  "CSM-T 打散机": {
+   "tier": 1,
+   "air": "低压风机",
+   "kw_per_m3min": 0
+  },
+  "转子磨/蜂巢磨": {
+   "tier": 1,
+   "air": "低压风机",
+   "kw_per_m3min": 0
+  },
+  "涡流磨(改性/打散)": {
+   "tier": 1,
+   "air": "低压风机",
+   "kw_per_m3min": 0
+  },
+  "气流分级机/线": {
+   "tier": 1,
+   "air": "低压风机（大風量）",
+   "kw_per_m3min": 0
+  },
+  "流化床气流磨": {
+   "tier": 2,
+   "air": "0.6~1 MPa 空压机",
+   "kw_per_m3min": 6.5
+  },
+  "圆盘式气流磨": {
+   "tier": 2,
+   "air": "0.6~0.85 MPa 空压机",
+   "kw_per_m3min": 6.5
+  },
+  "药用圆盘式气流磨": {
+   "tier": 2,
+   "air": "0.6~0.85 MPa 空压机",
+   "kw_per_m3min": 6.5
+  },
+  "实验室设备": {
+   "tier": 2,
+   "air": "视机型",
+   "kw_per_m3min": 6.5
+  },
+  "蒸汽动能磨": {
+   "tier": 3,
+   "air": "过热蒸汽锅炉 260~360℃",
+   "kw_per_m3min": 0
+  }
+ },
+ "family_cost_case": {
+  "MQPW15": {
+   "main_kw": "85~100",
+   "air_m3_min": 15,
+   "air_kw": "~98（15×6.5）",
+   "total_kw": "183~198"
+  },
+  "CSM-510": {
+   "main_kw": "30（粉碎）+12（分级）",
+   "fan_kw": "7.5",
+   "total_kw": "~49",
+   "scale_note": "同档产能下相差约 4 倍装机，还没算空压机房的占地/维护/露点"
+  }
+ },
+ "process_routes": [
+  {
+   "id": "R1",
+   "name": "湿法研磨 → 低温干燥",
+   "steps": [
+    "石臼磨（湿法）研磨到 100 目以细（<150µm）",
+    "55℃ 以下低温干燥 或 冷冻干燥至 8% 水分"
+   ],
+   "temp_limit_c": 55,
+   "pros": "湿法研磨水做冷却与润滑，无粉尘、无粉碎温升；研磨段能耗低",
+   "cons": "湿磨会加水：固含 55% 时干燥蒸发量从 32 kg/h 升到 ~140 kg/h（抖 4 倍）；设备占地大",
+   "equipment": [
+    "石臼磨（本公司有，手册未收录）"
+   ],
+   "evidence": "用户/工程口述 2026-12-10"
+  },
+  {
+   "id": "R2",
+   "name": "先低温干燥 → 后低温粉碎",
+   "steps": [
+    "55℃ 以下低温/冷冻干燥至水分 ≤8%",
+    "冷风气气流磨 或 冷风低温机械粉碎到 100 目左右"
+   ],
+   "temp_limit_c": 65,
+   "pros": "干燥负荷小（只蒸发 32 kg/h），设备可分段选型",
+   "cons": "干粉无水分缓冲，粉碎温升极快（秒级）；必须冷风/低温介质；冻干能耗 3~5 kWh/kg 水",
+   "equipment": [
+    "低温干燥机/冻干机",
+    "气流磨或 CSM（冷风/冷媒）"
+   ],
+   "evidence": "用户/工程口述 2026-12-10"
+  }
+ ],
+ "process_route_rule": "熟豆渣等高蛋白+高糖物料：美拉德在 65~80℃ 就明显发生，所以**干燥与粉碎各段都必须 ≤65℃（干燥段 ≤55℃）**。任何「热风一体化干燥+粉碎」设备（如 ULM-G 蜂巢磨，进风 100~120℃）都不适用——物料温度控不到 65℃ 以下，且一体机内粉碎发生在干燥段高温区。",
+ "quotation_model": {
+  "note": "报价系数体系（内部商务口径）：成本×系数=报价，成本×最低系数=成交下限。球磨与分级分开算。",
+  "bm": {
+   "includes": [
+    "球磨机裸机",
+    "研磨体",
+    "衬板",
+    "喂料/返料/乳化罐/输送管道等辅机"
+   ],
+   "list_coef": 1.3,
+   "floor_coef": 1.2
+  },
+  "classifier": {
+   "includes": [
+    "分级机",
+    "管道",
+    "平台"
+   ],
+   "list_coef": 2,
+   "floor_coef": 1.7
+  }
+ },
+ "cases": [
+  {
+   "id": "C-DOLOMITE-SA",
+   "material": "白云石 + 5% SiO2（沙特）",
+   "feed": "≤3 mm",
+   "target": "D97 5 µm",
+   "cap_t_ph": 2,
+   "config": {
+    "ball_mill": "陶瓷球磨 φ约3.0×9 m，电机 630 kW（原 3×7m/500kW 不足，筒体加长到 9m）",
+    "media_t": 42,
+    "liner_t": 24,
+    "classifier": "1 套 FW630/6，耐磨钢轮 + 上体局部氧化铝内衬（不追求全陶瓷）"
+   },
+   "specific_energy_kwh_t": 315,
+   "cost_wan": {
+    "mill_bare": 130,
+    "media_liner": 60,
+    "aux": 10,
+    "mill_total": 200,
+    "mill_list": 260,
+    "mill_floor": 240,
+    "classifier": 55,
+    "classifier_list": 110,
+    "classifier_floor": 93.5,
+    "total_list": 370,
+    "total_floor": 333.5
+   },
+   "why": "白云石粘度大、比碳酸钙稍难磨，再加 5% SiO2，陶瓷球密度低（3.6 vs 7.8），同功率产能降 20~30%，所以筒体从 7m 拉到 9m、功率从 500 提到 630 kW；分级不追求全陶瓷，钢轮耐磨 + 局部氧化铝内衬即可满足白度",
+   "evidence": "工程/商务确认 2026-12-10（姜靖禹）；报价系数为内部口径"
+  }
+ ],
+ "extra_materials": {
+  "玻璃态氧化硼": {
+   "den": 1.8,
+   "hard": 3,
+   "tags": [
+    "sticky",
+    "hygroscopic"
+   ],
+   "cat": "非金属矿"
+  },
+  "生物质碳": {
+   "den": 1.8,
+   "hard": 1.5,
+   "tags": [
+    "ex",
+    "static"
+   ],
+   "cat": "碳材料",
+   "note": "den 为真密度；堆积密度约 0.35，气流磨按真密度折算"
+  },
+  "滑石": {
+   "den": 2.7,
+   "hard": 1,
+   "tags": [
+    "nometal",
+    "sticky"
+   ],
+   "cat": "非金属矿"
+  },
+  "白云石": {
+   "den": 2.9,
+   "hard": 4,
+   "tags": [
+    "nometal"
+   ],
+   "cat": "非金属矿"
+  },
+  "沸石": {
+   "den": 2.2,
+   "hard": 4,
+   "tags": [],
+   "cat": "非金属矿"
+  },
+  "磷酸锌": {
+   "den": 4,
+   "hard": 3,
+   "tags": [
+    "nometal"
+   ],
+   "cat": "颜料"
+  },
+  "四环素碱": {
+   "den": 1.5,
+   "hard": 2,
+   "tags": [
+    "heat",
+    "ex"
+   ],
+   "cat": "医药"
+  },
+  "硬脂富马酸钠": {
+   "den": 1.1,
+   "hard": 2,
+   "tags": [
+    "heat",
+    "gmp",
+    "sticky"
+   ],
+   "cat": "医药"
+  },
+  "氧化物电解质": {
+   "den": 4.5,
+   "hard": 6,
+   "tags": [
+    "nometal",
+    "hygroscopic"
+   ],
+   "cat": "电池材料"
+  },
+  "金刚石": {
+   "den": 3.5,
+   "hard": 10,
+   "tags": [
+    "hard"
+   ],
+   "cat": "超硬"
+  },
+  "熟豆渣": {
+   "den": 0.4,
+   "hard": 1,
+   "tags": [
+    "heat"
+   ],
+   "cat": "食品"
+  },
+  "玻璃粉": {
+   "den": 2.5,
+   "hard": 5.5,
+   "tags": [
+    "nometal"
+   ],
+   "cat": "非金属矿"
+  },
+  "高岭土": {
+   "den": 2.6,
+   "hard": 2.5,
+   "tags": [
+    "nometal",
+    "agglo"
+   ],
+   "cat": "非金属矿"
+  },
+  "石墨": {
+   "den": 2.2,
+   "hard": 1.5,
+   "tags": [
+    "nometal",
+    "static"
+   ],
+   "cat": "碳材料"
+  },
+  "NFPP烧结料": {
+   "den": 3.1,
+   "hard": 4,
+   "tags": [
+    "nometal",
+    "agglo"
+   ],
+   "cat": "电池材料"
+  },
+  "磷酸铁钠": {
+   "den": 3.1,
+   "hard": 4,
+   "tags": [
+    "nometal",
+    "agglo"
+   ],
+   "cat": "电池材料"
+  },
+  "陶瓷合金": {
+   "den": 15.6,
+   "hard": 9,
+   "tags": [
+    "hard5",
+    "corr"
+   ],
+   "cat": "超硬"
+  },
+  "硬质合金": {
+   "den": 15.6,
+   "hard": 9,
+   "tags": [
+    "hard5",
+    "corr"
+   ],
+   "cat": "超硬"
+  },
+  "滑石粉": {
+   "den": 2.7,
+   "hard": 1,
+   "tags": [
+    "nometal",
+    "sticky"
+   ],
+   "cat": "非金属矿"
+  },
+  "碳基粉体": {
+   "den": 1.8,
+   "hard": 1.5,
+   "tags": [
+    "ex",
+    "static"
+   ],
+   "cat": "碳材料",
+   "note": "同上"
+  }
+ },
+ "extra_materials_note": "补充物料表：tags 含 nometal/heat/sticky/ex，select 会自动映射成 no_iron/heat_sensitive/sticky 排除规则，不靠人工输入。",
+ "attributes": [
+  "inert_gas",
+  "explosion_proof",
+  "low_temp",
+  "ceramic_lining",
+  "gmp_cip"
+ ],
+ "family_d50_um": {
+  "雷蒙磨(悬辊磨)": [
+   5,
+   45
+  ],
+  "流化床气流磨": [
+   1,
+   25
+  ],
+  "圆盘式气流磨": [
+   1.5,
+   45
+  ],
+  "药用圆盘式气流磨": [
+   1.5,
+   45
+  ],
+  "蒸汽动能磨": [
+   0.5,
+   10
+  ],
+  "机械粉碎(空气分级磨)": [
+   1.5,
+   45
+  ],
+  "气流分级机/线": [
+   1,
+   25
+  ],
+  "针盘磨": [
+   10,
+   45
+  ],
+  "锤式磨": [
+   10,
+   850
+  ],
+  "转子磨/蜂巢磨": [
+   1,
+   250
+  ],
+  "涡流磨(改性/打散)": [
+   1,
+   250
+  ],
+  "振动磨": [
+   2.5,
+   150
+  ],
+  "三辊磨": [
+   10,
+   45
+  ],
+  "球磨分级线": [
+   2,
+   45
+  ],
+  "实验室设备": [
+   1.5,
+   45
+  ],
+  "CSM-T 打散机": [
+   10,
+   200
+  ]
+ },
+ "family_d50_note": "族级 D50 可达范围（下限=该族最强型号能做到的细度），来自各节特点第一句；用于 --d50 硬过滤。source: L782/L840（MQW 1-25）、L927/L985（MQP 2-45，取全族 1.5）、L1255（蒸汽 0.5-10）、L1402（CSM-H 1.5-15→族 1.5）、L1586（FW 1-25）、L1724（FL 2-45）、L1876（CUM-P 10-45）、L1949（CUM-F 10-850）、L1992（ULM-G 1-250）、L2052（RTM 1-250）、L2108（ULM 3-45）、L2164（MZ 2.5-150）、L2552（三合一 1.5-45）",
+ "families": {
+  "流化床气流磨": {
+   "note": "MQW / MQL，涵盖单转子与多转子",
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "standard",
+   "ceramic_lining": "optional",
+   "gmp_cip": "none",
+   "evidence": {
+    "inert_gas": "L814/L876 可升级为氮气循环系统",
+    "low_temp": "L792 恒温或低温无介质粉碎",
+    "ceramic_lining": "L800 氧化铝/氧化锆/碳化硅内衬"
+   }
+  },
+  "圆盘式气流磨": {
+   "note": "MQP / MQPW；医药用途需选「医药专用构型”（同一参数表，配 CIP/SIP + 无死角）",
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "standard",
+   "ceramic_lining": "optional",
+   "gmp_cip": "optional",
+   "evidence": {
+    "inert_gas": "L1021/L1194",
+    "low_temp": "L997/L1182",
+    "ceramic_lining": "L1007/L1188",
+    "gmp_cip": "L1146~L1148 医药专用构型 CIP/SIP + GMP/FDA"
+   }
+  },
+  "药用圆盘式气流磨": {
+   "note": "MQP 医药专用构型（与 MQP 同参数表，配置不同）",
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "standard",
+   "ceramic_lining": "optional",
+   "gmp_cip": "standard",
+   "evidence": {
+    "gmp_cip": "L1146 CIP/SIP、L1148 符合 GMP/FDA",
+    "inert_gas": "L1162",
+    "explosion_proof": "L1156 易实现防爆验证"
+   }
+  },
+  "蒸汽动能磨": {
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "none",
+   "ceramic_lining": "optional",
+   "gmp_cip": "none",
+   "evidence": {
+    "inert_gas": "L1293 可升级氮气循环",
+    "ceramic_lining": "L1275"
+   },
+   "selection": {
+    "min_cap_kg_h": 400,
+    "price": "high",
+    "media": "过热蒸汽 260~360℃",
+    "rule": "只有大产量（≥400 kg/h）且价格不敏感时才选；否则优先其它族。遇水敏感物料（如含锂氧化物电解质）不可用。",
+    "evidence": "L1255 D50 0.5~10；型号产量 400~10000 kg/h"
+   }
+  },
+  "机械粉碎(空气分级磨)": {
+   "note": "CSM-V / H / VD / HJ 四构型",
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "optional",
+   "ceramic_lining": "optional",
+   "gmp_cip": "none",
+   "evidence": {
+    "inert_gas": "L1353/L1426/L1489/L1543 惰性气体循环",
+    "low_temp": "L1353 可选高温/低温/常温",
+    "ceramic_lining": "L1341"
+   }
+  },
+  "气流分级机/线": {
+   "note": "FW/HTS、FL/ITC",
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "none",
+   "ceramic_lining": "optional",
+   "gmp_cip": "none",
+   "evidence": {
+    "inert_gas": "L1610/L1677/L1748/L1813/L1868",
+    "ceramic_lining": "L1634 陶瓷轮可选"
+   }
+  },
+  "针盘磨": {
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "optional",
+   "ceramic_lining": "optional",
+   "gmp_cip": "none",
+   "evidence": {
+    "inert_gas": "L1900 惰性气体循环",
+    "low_temp": "L1900 高温/低温/常温"
+   }
+  },
+  "锤式磨": {
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "optional",
+   "ceramic_lining": "optional",
+   "gmp_cip": "none",
+   "evidence": {
+    "inert_gas": "L1967",
+    "low_temp": "L1967",
+    "explosion_proof": "L1965"
+   }
+  },
+  "转子磨/蜂巢磨": {
+   "note": "ULM-G 蜂巢磨 + ULM 转子磨；只有 ULM-G 带干燥能力",
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "optional",
+   "ceramic_lining": "optional",
+   "gmp_cip": "none",
+   "can_dry": true,
+   "evap_kg_h": [
+    200,
+    1600
+   ],
+   "evidence": {
+    "explosion_proof": "L2028/L2130",
+    "inert_gas": "L2130",
+    "low_temp": "L2126 可外接冷却空气",
+    "can_dry": "L2010 ULM-G 系列干燥打散改性用转子磨；L2020 蒸发量 kgH2O/h 200~1600"
+   }
+  },
+  "涡流磨(改性/打散)": {
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "standard",
+   "ceramic_lining": "optional",
+   "gmp_cip": "none",
+   "evidence": {
+    "low_temp": "L2060 处理风量大、粉碎温度低",
+    "explosion_proof": "L2080"
+   }
+  },
+  "振动磨": {
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "optional",
+   "ceramic_lining": "optional",
+   "gmp_cip": "optional",
+   "evidence": {
+    "inert_gas": "L2228 防氧化/防爆炸配置",
+    "low_temp": "L2228 常温/水冷/低温/超低温",
+    "gmp_cip": "L2234 制药行业可按 GMP/FDA 设计"
+   }
+  },
+  "三辊磨": {
+   "inert_gas": "none",
+   "explosion_proof": "none",
+   "low_temp": "none",
+   "ceramic_lining": "optional",
+   "gmp_cip": "none",
+   "evidence": {
+    "ceramic_lining": "L2415 内衬可采用陶瓷"
+   }
+  },
+  "球磨分级线": {
+   "inert_gas": "none",
+   "explosion_proof": "none",
+   "low_temp": "none",
+   "ceramic_lining": "standard",
+   "gmp_cip": "none",
+   "evidence": {
+    "ceramic_lining": "L2509 无铁污染设计，氧化铝陶瓷衬板"
+   }
+  },
+  "CSM-T 打散机": {
+   "inert_gas": "unknown",
+   "explosion_proof": "unknown",
+   "low_temp": "unknown",
+   "ceramic_lining": "unknown",
+   "gmp_cip": "unknown",
+   "evidence": {}
+  },
+  "实验室设备": {
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "standard",
+   "ceramic_lining": "optional",
+   "gmp_cip": "none",
+   "evidence": {}
+  },
+  "雷蒙磨(悬辊磨)": {
+   "inert_gas": "none",
+   "explosion_proof": "optional",
+   "low_temp": "none",
+   "ceramic_lining": "none",
+   "gmp_cip": "none",
+   "vendor": "external",
+   "note": "非产品线的行业通用经济型方案；饲料/滤料类低附加值粗粉（325 目以粗）主流选择",
+   "evidence": {}
+  },
+  "辅助设备": {
+   "inert_gas": "unknown",
+   "explosion_proof": "unknown",
+   "low_temp": "unknown",
+   "ceramic_lining": "unknown",
+   "gmp_cip": "unknown",
+   "evidence": {}
+  }
+ },
+ "units": {
+  "5R雷蒙磨": {
+   "in_models": false,
+   "family": "雷蒙磨(悬辊磨)",
+   "vendor": "external",
+   "note": "行业通用经济型磨机（非本公司产品线）。5R = 5 磨辊；325 目产量 3~5 t/h；本体约 35 万元。饲料/滤料类低附加值沸石/膨润土/方解石的主流选择。缺点：粒度分布宽、磨辊磨环需定期更换。",
+   "inert_gas": "none",
+   "explosion_proof": "optional",
+   "low_temp": "none",
+   "ceramic_lining": "none",
+   "gmp_cip": "none",
+   "cap_kg_h": [
+    3000,
+    5000
+   ],
+   "d50_um": [
+    5,
+    45
+   ],
+   "price_cny": 350000,
+   "power_kw": "主机 75~90 + 风机 75 + 分级 15~22 ≈ 180 kW",
+   "evidence": {
+    "source": "用户/工程口述 2026-12-10："
+   }
+  },
+  "MQW200": {
+   "in_models": false,
+   "family": "流化床气流磨",
+   "note": "工程指定型号（2026-12-10 滑石 D50 5µm 案例）；手册 MQW 系列只到 240、无 200，属扩展型号。产能按 160（2000~8000）与 240（4000~12000）插值估，需确认",
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "standard",
+   "ceramic_lining": "optional",
+   "gmp_cip": "none",
+   "cap_kg_h": [
+    3000,
+    10000
+   ],
+   "d50_um": [
+    1,
+    25
+   ],
+   "evidence": {
+    "source": "工程确认；手册未收录该型号"
+   }
+  },
+  "MQW10T": {
+   "in_models": false,
+   "family": "流化床气流磨",
+   "note": "生物质碳专用（工程指定 2026-12-10）；T = 定制配置（防爆/氮气/超细，待确认）。基型 MQW10：20~300 kg/h、D97 3~45、叶轮 140mm",
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "standard",
+   "ceramic_lining": "optional",
+   "gmp_cip": "none",
+   "cap_kg_h": [
+    20,
+    300
+   ],
+   "d50_um": [
+    1,
+    25
+   ],
+   "evidence": {
+    "source": "工程确认；手册未收录 T 型配置"
+   }
+  },
+  "MQW03T": {
+   "in_models": false,
+   "family": "流化床气流磨",
+   "note": "金刚石专用型（领导指定 2026-12-10）；T 后缀含义与完整参数待确认。基型 MQW03：D50 1~25、D97 3~45、叶轮 60mm、喷嘠 3×2.4mm、气耗 0.6~1 m³/min",
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "standard",
+   "ceramic_lining": "optional",
+   "gmp_cip": "none",
+   "cap_kg_h": [
+    0.3,
+    1
+   ],
+   "cap_note": "基型 0.3~1 kg/h；需求 2.4 kg/h 与该区间不匹配，需核实 T 型实际产能或台数",
+   "d50_um": [
+    1,
+    25
+   ],
+   "evidence": {
+    "hardness": "expert override EO1（手册未收录该型号）"
+   }
+  },
+  "三合一实验室粉碎分级机": {
+   "note": "气流粉碎+气流分级+机械粉碎三合一；无参数表，仅特性段",
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "standard",
+   "ceramic_lining": "optional",
+   "gmp_cip": "none",
+   "cap_kg_h": [
+    0.5,
+    30
+   ],
+   "d50_um": [
+    1.5,
+    45
+   ],
+   "evidence": {
+    "inert_gas": "L2576 可实现惰性气体循环氛围，易燃易爆物料的粉体分级；L2558 可选用惰性气体保护",
+    "ceramic_lining": "L2582 全陶瓷结构零金属污染",
+    "low_temp": "L2552 D50 1.5~45 可调"
+   }
+  },
+  "MQP01实验室用气流磨": {
+   "in_models": true,
+   "note": "最小处理量 0.5 克/次；0.5~300 g/h（参数已在 MQP 表里，避免重复计数）",
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "standard",
+   "ceramic_lining": "optional",
+   "gmp_cip": "none",
+   "evidence": {
+    "inert_gas": "L2618 可升级氮气循环",
+    "ceramic_lining": "L2610 全陶瓷",
+    "explosion_proof": "L2608 易实现防爆验证"
+   }
+  },
+  "CUM180万能磨": {
+   "note": "125~425µm，1.5kW，自带筛网；做不到 D50<100µm",
+   "inert_gas": "none",
+   "explosion_proof": "none",
+   "low_temp": "none",
+   "ceramic_lining": "none",
+   "gmp_cip": "none",
+   "cap_kg_h": [
+    0.5,
+    5
+   ],
+   "d50_um": [
+    125,
+    425
+   ],
+   "evidence": {}
+  },
+  "FS05惯性分级机": {
+   "family": "气流分级机/线",
+   "note": "COANDA 原理，无转动体，只分级不粉碎",
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "optional",
+   "ceramic_lining": "none",
+   "gmp_cip": "none",
+   "evidence": {
+    "inert_gas": "L2654 惰性气体循环",
+    "explosion_proof": "L2652"
+   }
+  },
+  "MZ03振动磨": {
+   "family": "振动磨",
+   "note": "3L 磨筒，500~1000 g/h，100~1250 目（≈10~150µm）",
+   "inert_gas": "none",
+   "explosion_proof": "none",
+   "low_temp": "none",
+   "ceramic_lining": "optional",
+   "gmp_cip": "none",
+   "cap_kg_h": [
+    0.5,
+    1
+   ],
+   "d50_um": [
+    10,
+    150
+   ],
+   "evidence": {
+    "ceramic_lining": "L2670 关键部件可选用全陶瓷"
+   }
+  },
+  "CSM120H": {
+   "family": "机械粉碎(空气分级磨)",
+   "cap_kg_h": [
+    1,
+    6
+   ],
+   "note": "手册未收录；实验室主力小机（盘径120，H卧式）",
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "optional",
+   "ceramic_lining": "optional",
+   "gmp_cip": "none",
+   "in_models": false,
+   "anchors": [
+    "多孔碳 D50 13 → 1.5 kg/h",
+    "磷酸铁 D50 3~5 → 1.3~2.3 kg/h"
+   ],
+   "evidence": "用户 2026-12-11 两例实测",
+   "d50_um": [
+    1.5,
+    45
+   ]
+  },
+  "CSM510VD": {
+   "family": "机械粉碎(空气分级磨)",
+   "cap_kg_h": [
+    500,
+    900
+   ],
+   "note": "钠电正极主力（VD 构型，偏细 1.5~15）",
+   "inert_gas": "standard",
+   "explosion_proof": "optional",
+   "low_temp": "optional",
+   "ceramic_lining": "standard",
+   "gmp_cip": "none",
+   "in_models": false,
+   "anchors": [
+    "NFPP D50 12 → 566 kg/h",
+    "钠电正极 D50 3.72 → 700 kg/h"
+   ],
+   "evidence": "42 kW ÷ 0.7 t/h = 60 kWh/t",
+   "d50_um": [
+    1.5,
+    15
+   ]
+  },
+  "CSM630VL": {
+   "family": "机械粉碎(空气分级磨)",
+   "cap_kg_h": [
+    300,
+    700
+   ],
+   "note": "VL 构型（手册未收录，疑为保纤维/粗粉型）",
+   "inert_gas": "optional",
+   "explosion_proof": "optional",
+   "low_temp": "optional",
+   "ceramic_lining": "optional",
+   "gmp_cip": "none",
+   "in_models": false,
+   "anchors": [
+    "硅灰石 D50 16 / D97 75 → 520 kg/h 单台"
+   ],
+   "evidence": "37 kW ÷ 0.52 t/h = 71 kWh/t",
+   "d50_um": [
+    1.5,
+    45
+   ]
+  }
+ },
+ "bulk_density": {
+  "白炭黑": 0.2,
+  "二氧化硅": 0.2,
+  "气相白炭黑": 0.08,
+  "硅微粉": 0.5,
+  "硅灰石": 0.5,
+  "多孔碳": 0.3,
+  "多孔炭": 0.3,
+  "树脂碳": 0.6,
+  "硬碳": 0.7,
+  "生物质碳": 0.35,
+  "石墨烯": 0.1,
+  "活性炭": 0.4,
+  "炭黑": 0.15,
+  "导电炭黑": 0.12,
+  "磷酸铁": 0.9,
+  "电池级磷酸铁": 0.9,
+  "磷酸铁锂": 1,
+  "磷酸锰铁锂": 1,
+  "NFPP烧结料": 1,
+  "磷酸铁钠": 1,
+  "氧化镁": 0.9,
+  "轻质氧化镁": 0.25,
+  "氟化钙": 1.2,
+  "萤石粉": 1.2,
+  "氯化钠": 1.2,
+  "三元材料": 1.8,
+  "氮化铝": 1,
+  "滑石": 0.6
+ },
+ "csm_energy_by_mohs": [
+  {
+   "mohs_max": 3,
+   "kwh_t": 45
+  },
+  {
+   "mohs_max": 4,
+   "kwh_t": 55
+  },
+  {
+   "mohs_max": 5,
+   "kwh_t": 75
+  },
+  {
+   "mohs_max": 6,
+   "kwh_t": 110
+  },
+  {
+   "mohs_max": 9,
+   "kwh_t": 150
+  }
+ ]
+}

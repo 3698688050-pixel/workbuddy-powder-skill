@@ -1,0 +1,321 @@
+{
+  "meta": {
+    "note": "案例推理库（CBR）：工程/商务已确认的正确答案。select 先检索相似案例，再走规则。",
+    "source": "2026-12-10 与用户/工程逐例确认"
+  },
+  "cases": [
+    {
+      "id": "C01",
+      "material": "白云石 + 5% SiO2",
+      "category": "非金属矿",
+      "d97": 5,
+      "d50": null,
+      "cap_kg_h": 2000,
+      "answer_family": "球磨分级线",
+      "answer_model": "陶瓷球磨3×9m630kW+FW630/6",
+      "traits": [
+        "nometal"
+      ],
+      "key_constraints": [
+        "白度要求",
+        "硅磨蚀"
+      ],
+      "lesson": "白度 → 陶瓷球磨，不是钢球；5% SiO2 磨蚀 → 筒体从 7m 加长到 9m、功率 500→630kW",
+      "answer_note": "定制线，库里无对应型号"
+    },
+    {
+      "id": "C02",
+      "material": "天然沸石",
+      "category": "非金属矿",
+      "d97": 45,
+      "d50": 20,
+      "cap_kg_h": 5000,
+      "answer_family": "雷蒙磨(悬辊磨)",
+      "answer_model": "5R雷蒙磨",
+      "traits": [],
+      "key_constraints": [
+        "饲料/滤料用途",
+        "低附加值",
+        "粗粉"
+      ],
+      "lesson": "粗粉 + 低附加值 → 雷蒙磨；不要用球磨线（966kW vs 180kW，差 5 倍成本）",
+      "answer_note": "约 4 t/h，35 万"
+    },
+    {
+      "id": "C03",
+      "material": "玻璃粉 Fe<10ppm",
+      "category": "非金属矿",
+      "d97": 54,
+      "d50": 45,
+      "cap_kg_h": 5000,
+      "answer_family": "球磨分级线",
+      "answer_model": "陶瓷球磨2.4×7/315kW+FW630/4",
+      "traits": [
+        "nometal"
+      ],
+      "key_constraints": [
+        "Fe<10ppm",
+        "三档粒度共线"
+      ],
+      "lesson": "45µm 档不用分级机（太粗，分级效率低）；315kW 而不是 280；10/7µm 产能只有 1.8/1.1 t/h",
+      "answer_note": "定制线，库里无对应型号"
+    },
+    {
+      "id": "C04",
+      "material": "磷酸锌",
+      "category": "颜料",
+      "d97": 12,
+      "d50": 4,
+      "cap_kg_h": 50,
+      "answer_family": "流化床气流磨",
+      "answer_model": "MQW10",
+      "traits": [
+        "nometal"
+      ],
+      "key_constraints": [
+        "涂料填料",
+        "D50 4 细端"
+      ],
+      "lesson": "304 壳体 + 陶瓷分级轮/喷嘴；D50 4 µm 是细端，产能按标称区间下半段估",
+      "answer_note": "100kg/h 用 MQW20，200kg/h 用 MQW30"
+    },
+    {
+      "id": "C05",
+      "material": "熟豆渣（含水 20%）",
+      "category": "食品",
+      "d97": null,
+      "d50": 65,
+      "cap_kg_h": 200,
+      "answer_family": "工艺路线",
+      "answer_model": "石臼磨+低温干燥",
+      "traits": [
+        "heat_sensitive",
+        "wet"
+      ],
+      "key_constraints": [
+        "美拉德 <65℃",
+        "含水 20%"
+      ],
+      "lesson": "干燥与粉碎必须分段，任何热风一体机（ULM-G 100~120℃进风）都不行",
+      "answer_note": "工艺路线，非单机"
+    },
+    {
+      "id": "C06",
+      "material": "硬脂富马酸钠",
+      "category": "医药",
+      "d97": 20,
+      "d50": 13,
+      "cap_kg_h": 25,
+      "answer_family": "圆盘式气流磨",
+      "answer_model": "MQP10",
+      "traits": [
+        "heat_sensitive",
+        "gmp"
+      ],
+      "key_constraints": [
+        "药用辅料",
+        "粘性",
+        "低熔点"
+      ],
+      "lesson": "GMP + 热敏 + 粘 → MQP 医药专用；粘性产能折减 0.5~0.7，选型要留余量",
+      "answer_note": "医药专用构型 + 低温 + 陶瓷内衬"
+    },
+    {
+      "id": "C07",
+      "material": "四环素碱",
+      "category": "医药",
+      "d97": 15,
+      "d50": 7,
+      "cap_kg_h": 10,
+      "answer_family": "实验室设备",
+      "answer_model": "三合一实验室粉碎分级机",
+      "traits": [
+        "heat_sensitive",
+        "explosive"
+      ],
+      "key_constraints": [
+        "易氧化",
+        "易爆",
+        "热敏",
+        "产量不要求高"
+      ],
+      "lesson": "氮气循环是硬约束（不是选配）；产量小时三合一比 MQP 更合适（惰性循环 + 0.1µm 过滤 + 全陶瓷）",
+      "answer_note": "+ 氮气循环"
+    },
+    {
+      "id": "C08",
+      "material": "玻璃态氧化硼",
+      "category": "非金属矿",
+      "d97": 100,
+      "d50": 37,
+      "cap_kg_h": 250,
+      "answer_family": "机械粉碎(空气分级磨)",
+      "answer_model": "510",
+      "traits": [
+        "sticky"
+      ],
+      "key_constraints": [
+        "强吸湿",
+        "粘",
+        "莫氏 3"
+      ],
+      "lesson": "吸湿 + 粘 → CSM（机械磨 tier1）不是气流磨；必须闭路除湿，否则逐小时累积水分",
+      "answer_note": "CSM-510 + 闭路除湿（露点 ≤-20℃）"
+    },
+    {
+      "id": "C09",
+      "material": "生物质碳（100 目）",
+      "category": "碳材料",
+      "d97": 150,
+      "d50": 45,
+      "cap_kg_h": 2000,
+      "answer_family": "机械粉碎(空气分级磨)",
+      "answer_model": "1250",
+      "traits": [
+        "explosive"
+      ],
+      "key_constraints": [
+        "粗粉",
+        "大产量",
+        "可燃粉尘"
+      ],
+      "lesson": "粗粉 + 大产量 → 机械磨；ATEX 是硬要求（不只是国内防爆设计）",
+      "answer_note": "CSM-V 1250 + ATEX 防爆"
+    },
+    {
+      "id": "C10",
+      "material": "生物质碳（超细）",
+      "category": "碳材料",
+      "d97": 19,
+      "d50": 7,
+      "cap_kg_h": 100,
+      "answer_family": "流化床气流磨",
+      "answer_model": "MQW10T",
+      "traits": [
+        "explosive"
+      ],
+      "key_constraints": [
+        "超细 D99<20",
+        "窄分布",
+        "可燃粉尘"
+      ],
+      "lesson": "D99 严 → 气流磨（分布 1.5~2 倍），不是机械磨（5~8 倍）；MQW 顶置分级轮切割点更准",
+      "answer_note": "T 型定制配置"
+    },
+    {
+      "id": "C11",
+      "material": "锯切级金刚石",
+      "category": "超硬",
+      "d97": 61,
+      "d50": 30,
+      "cap_kg_h": 2.4,
+      "answer_family": "流化床气流磨",
+      "answer_model": "MQW03T",
+      "traits": [
+        "hard"
+      ],
+      "key_constraints": [
+        "莫氏 10",
+        "粗进料 40-45 目"
+      ],
+      "lesson": "手册写「硬度 9 以下」是经营口径；超硬料优先气流磨（自磨 + 脆性大）",
+      "answer_note": "T 型"
+    },
+    {
+      "id": "C12",
+      "material": "滑石",
+      "category": "非金属矿",
+      "d97": 11,
+      "d50": 5,
+      "cap_kg_h": 5000,
+      "answer_family": "流化床气流磨",
+      "answer_model": "MQW200",
+      "traits": [
+        "nometal"
+      ],
+      "key_constraints": [
+        "白度",
+        "片状结构"
+      ],
+      "lesson": "滑石第一指标是白度 → 排除铁接触（球磨/CSM）；同时要保片状 → 气流磨优于球磨",
+      "answer_note": "扩展型号，产能待确认"
+    },
+    {
+      "id": "C13",
+      "material": "氧化物电解质",
+      "category": "电池材料",
+      "d97": 1.5,
+      "d50": 0.5,
+      "cap_kg_h": 3,
+      "answer_family": "实验室设备",
+      "answer_model": "三合一实验室粉碎分级机",
+      "traits": [
+        "nometal",
+        "hygroscopic"
+      ],
+      "key_constraints": [
+        "D50 0.5 极细",
+        "怕水（Li2CO3）"
+      ],
+      "lesson": "干法气流磨下限 1~1.5 µm；蒸汽磨虽能到 0.5 但遇水不可用；产量小时三合一",
+      "answer_note": "D50 1.5 起；0.5 是硬指标则需湿法砂磨"
+    },
+    {
+      "id": "C14",
+      "material": "氯化钠",
+      "category": "食品",
+      "d97": 20,
+      "d50": 7,
+      "cap_kg_h": 3.5,
+      "answer_family": "流化床气流磨",
+      "answer_model": "MQW06",
+      "traits": [],
+      "key_constraints": [
+        "小产量连续生产",
+        "吸湿/腐蚀"
+      ],
+      "lesson": "3.5 kg/h 不要选三合一（间歇式实验室机）也不要选 03（太小），06 是档位空隙里唯一选择；316L + 除湿",
+      "answer_note": "316L + 除湿"
+    },
+    {
+      "id": "C15",
+      "material": "三元材料",
+      "category": "电池材料",
+      "d97": 15,
+      "d50": 3.5,
+      "cap_kg_h": 22,
+      "answer_family": "流化床气流磨",
+      "answer_model": "MQW06",
+      "traits": [
+        "nometal"
+      ],
+      "key_constraints": [
+        "D10≥1.1/D50 3.5/D90≤15",
+        "电池材料防金属污染"
+      ],
+      "lesson": "22 kg/h 跑 06 的 73% 负荷是正常工况，不要因为「虚标」就选 MQW10（余量 13 倍反而过配）；全陶瓷接触件",
+      "answer_note": "全陶瓷接触件"
+    },
+    {
+      "id": "C16",
+      "material": "氮化铝",
+      "category": "高新材料",
+      "d97": 5,
+      "d50": 2.3,
+      "cap_kg_h": 1.5,
+      "answer_family": "流化床气流磨",
+      "answer_model": "MQW06",
+      "traits": [
+        "nometal",
+        "hygroscopic"
+      ],
+      "key_constraints": [
+        "莫氏 8",
+        "遇水水解",
+        "1.5 kg/h 小批量"
+      ],
+      "lesson": "莫氏 8 排除 CSM/ULM/MQPW；1.5 kg/h 仍选 06（标称下限 10 不是物理下限），不选三合一；氮气闭路 + 全陶瓷",
+      "answer_note": "氮气闭路 + 全陶瓷"
+    }
+  ]
+}

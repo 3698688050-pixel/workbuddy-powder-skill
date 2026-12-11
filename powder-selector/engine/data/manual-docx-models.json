@@ -1,0 +1,7251 @@
+[
+  {
+    "family": "流化床气流磨",
+    "model": "MQW03",
+    "feed_max_mm": 1.0,
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "0.3~1",
+      "min": 0.3,
+      "max": 1.0
+    },
+    "motor_kw": {
+      "raw": "2.2",
+      "min": 2.2,
+      "max": 2.2
+    },
+    "weight_t": {
+      "raw": "0.1",
+      "min": 0.1,
+      "max": 0.1
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQW06",
+    "feed_max_mm": 2.0,
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "10~30",
+      "min": 10.0,
+      "max": 30.0
+    },
+    "motor_kw": {
+      "raw": "3",
+      "min": 3.0,
+      "max": 3.0
+    },
+    "weight_t": {
+      "raw": "0.3",
+      "min": 0.3,
+      "max": 0.3
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQW10",
+    "feed_max_mm": 2.0,
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "20~300",
+      "min": 20.0,
+      "max": 300.0
+    },
+    "motor_kw": {
+      "raw": "5.5",
+      "min": 5.5,
+      "max": 5.5
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQW20",
+    "feed_max_mm": 3.0,
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "40~600",
+      "min": 40.0,
+      "max": 600.0
+    },
+    "motor_kw": {
+      "raw": "11",
+      "min": 11.0,
+      "max": 11.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQW30",
+    "feed_max_mm": 3.0,
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "100~900",
+      "min": 100.0,
+      "max": 900.0
+    },
+    "motor_kw": {
+      "raw": "15",
+      "min": 15.0,
+      "max": 15.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQW40",
+    "feed_max_mm": 5.0,
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "200~1200",
+      "min": 200.0,
+      "max": 1200.0
+    },
+    "motor_kw": {
+      "raw": "15/7.5*3",
+      "min": 157.5,
+      "max": 157.5,
+      "qty": 157.5,
+      "count": 3
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQW60",
+    "feed_max_mm": 5.0,
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "500~2000",
+      "min": 500.0,
+      "max": 2000.0
+    },
+    "motor_kw": {
+      "raw": "7.5*3",
+      "min": 7.5,
+      "max": 7.5,
+      "qty": 7.5,
+      "count": 3
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQW80",
+    "feed_max_mm": 5.0,
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "800-3000",
+      "min": 800.0,
+      "max": 3000.0
+    },
+    "motor_kw": {
+      "raw": "11*4",
+      "min": 11.0,
+      "max": 11.0,
+      "qty": 11.0,
+      "count": 4
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQW100",
+    "feed_max_mm": 5.0,
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1000-4000",
+      "min": 1000.0,
+      "max": 4000.0
+    },
+    "motor_kw": {
+      "raw": "45",
+      "min": 45.0,
+      "max": 45.0
+    },
+    "weight_t": {
+      "raw": "5.5",
+      "min": 5.5,
+      "max": 5.5
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQW120",
+    "feed_max_mm": 5.0,
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1500-6000",
+      "min": 1500.0,
+      "max": 6000.0
+    },
+    "motor_kw": {
+      "raw": "55",
+      "min": 55.0,
+      "max": 55.0
+    },
+    "weight_t": {
+      "raw": "6.5",
+      "min": 6.5,
+      "max": 6.5
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQW160",
+    "feed_max_mm": 5.0,
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "2000-8000",
+      "min": 2000.0,
+      "max": 8000.0
+    },
+    "motor_kw": {
+      "raw": "55",
+      "min": 55.0,
+      "max": 55.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQW240",
+    "feed_max_mm": 5.0,
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "4000-12000",
+      "min": 4000.0,
+      "max": 12000.0
+    },
+    "motor_kw": {
+      "raw": "90",
+      "min": 90.0,
+      "max": 90.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL03",
+    "d97_min_um": 6.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "10~40",
+      "min": 10.0,
+      "max": 40.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL06",
+    "d97_min_um": 6.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "10~60",
+      "min": 10.0,
+      "max": 60.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL10",
+    "d97_min_um": 6.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "20~300",
+      "min": 20.0,
+      "max": 300.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL20",
+    "d97_min_um": 6.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "40~600",
+      "min": 40.0,
+      "max": 600.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL30",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "100~900",
+      "min": 100.0,
+      "max": 900.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL40",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "200~1200",
+      "min": 200.0,
+      "max": 1200.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL60",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "500~2000",
+      "min": 500.0,
+      "max": 2000.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL80",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "800-3000",
+      "min": 800.0,
+      "max": 3000.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL100",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1000-4000",
+      "min": 1000.0,
+      "max": 4000.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL120",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1500-6000",
+      "min": 1500.0,
+      "max": 6000.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL160",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "2000-8000",
+      "min": 2000.0,
+      "max": 8000.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL240",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "4000-12000",
+      "min": 4000.0,
+      "max": 12000.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL03",
+    "motor_kw": {
+      "raw": "4",
+      "min": 4.0,
+      "max": 4.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL06",
+    "motor_kw": {
+      "raw": "4",
+      "min": 4.0,
+      "max": 4.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL10",
+    "motor_kw": {
+      "raw": "5.5",
+      "min": 5.5,
+      "max": 5.5
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL20",
+    "motor_kw": {
+      "raw": "7.5",
+      "min": 7.5,
+      "max": 7.5
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL30",
+    "motor_kw": {
+      "raw": "7.5",
+      "min": 7.5,
+      "max": 7.5
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL40",
+    "motor_kw": {
+      "raw": "11",
+      "min": 11.0,
+      "max": 11.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL60",
+    "motor_kw": {
+      "raw": "15",
+      "min": 15.0,
+      "max": 15.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL80",
+    "motor_kw": {
+      "raw": "22",
+      "min": 22.0,
+      "max": 22.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL100",
+    "motor_kw": {
+      "raw": "11*3",
+      "min": 11.0,
+      "max": 11.0,
+      "qty": 11.0,
+      "count": 3
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL120",
+    "motor_kw": {
+      "raw": "11*4",
+      "min": 11.0,
+      "max": 11.0,
+      "qty": 11.0,
+      "count": 4
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL160",
+    "motor_kw": {
+      "raw": "15*4",
+      "min": 15.0,
+      "max": 15.0,
+      "qty": 15.0,
+      "count": 4
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "流化床气流磨",
+    "model": "MQL240",
+    "motor_kw": {
+      "raw": "11*6",
+      "min": 11.0,
+      "max": 11.0,
+      "qty": 11.0,
+      "count": 6
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "圆盘式气流磨",
+    "model": "MQP01",
+    "feed_max_mm": 1.0,
+    "d97_min_um": 5.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "0.02-0.1",
+      "min": 0.02,
+      "max": 0.1
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "圆盘式气流磨",
+    "model": "MQP02",
+    "feed_max_mm": 1.0,
+    "d97_min_um": 5.0,
+    "d97_max_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "圆盘式气流磨",
+    "model": "MQP03",
+    "feed_max_mm": 1.0,
+    "d97_min_um": 5.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1~10",
+      "min": 1.0,
+      "max": 10.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "圆盘式气流磨",
+    "model": "MQP06",
+    "feed_max_mm": 1.0,
+    "d97_min_um": 5.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "5~30",
+      "min": 5.0,
+      "max": 30.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "圆盘式气流磨",
+    "model": "MQP10",
+    "feed_max_mm": 1.0,
+    "d97_min_um": 5.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "10~200",
+      "min": 10.0,
+      "max": 200.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "圆盘式气流磨",
+    "model": "MQP20",
+    "feed_max_mm": 2.0,
+    "d97_min_um": 5.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "50~500",
+      "min": 50.0,
+      "max": 500.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "圆盘式气流磨",
+    "model": "MQP30",
+    "feed_max_mm": 2.0,
+    "d97_min_um": 5.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "100~800",
+      "min": 100.0,
+      "max": 800.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "圆盘式气流磨",
+    "model": "MQP40",
+    "feed_max_mm": 2.0,
+    "d97_min_um": 5.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "200~1000",
+      "min": 200.0,
+      "max": 1000.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "圆盘式气流磨",
+    "model": "MQP60",
+    "feed_max_mm": 2.0,
+    "d97_min_um": 5.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "500~2000",
+      "min": 500.0,
+      "max": 2000.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "圆盘式气流磨",
+    "model": "MQP80",
+    "feed_max_mm": 2.0,
+    "d97_min_um": 5.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1000~3000",
+      "min": 1000.0,
+      "max": 3000.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "圆盘式气流磨",
+    "model": "MQP100",
+    "feed_max_mm": 2.0,
+    "d97_min_um": 5.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "4000~6000",
+      "min": 4000.0,
+      "max": 6000.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "圆盘式气流磨",
+    "model": "MQPW10",
+    "feed_max_mm": 2.0,
+    "d97_min_um": 5.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "50~200",
+      "min": 50.0,
+      "max": 200.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "圆盘式气流磨",
+    "model": "MQPW20",
+    "feed_max_mm": 2.0,
+    "d97_min_um": 5.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "100~400",
+      "min": 100.0,
+      "max": 400.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "圆盘式气流磨",
+    "model": "MQPW06",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "10～200",
+      "min": 10.0,
+      "max": 200.0
+    },
+    "motor_kw": {
+      "raw": "30～37",
+      "min": 30.0,
+      "max": 37.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "圆盘式气流磨",
+    "model": "MQPW10",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "20～400",
+      "min": 20.0,
+      "max": 400.0
+    },
+    "motor_kw": {
+      "raw": "65～85",
+      "min": 65.0,
+      "max": 85.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "圆盘式气流磨",
+    "model": "MQPW15",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "50～800",
+      "min": 50.0,
+      "max": 800.0
+    },
+    "motor_kw": {
+      "raw": "85～ 100",
+      "min": 85.0,
+      "max": 100.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "圆盘式气流磨",
+    "model": "MQPW20",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "150～1500",
+      "min": 150.0,
+      "max": 1500.0
+    },
+    "motor_kw": {
+      "raw": "120～142",
+      "min": 120.0,
+      "max": 142.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "圆盘式气流磨",
+    "model": "MQPW30",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "300～2000",
+      "min": 300.0,
+      "max": 2000.0
+    },
+    "motor_kw": {
+      "raw": "175～200",
+      "min": 175.0,
+      "max": 200.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "280",
+    "motor_kw": {
+      "raw": "7.5",
+      "min": 7.5,
+      "max": 7.5
+    },
+    "air_m3_h": {
+      "raw": "700",
+      "min": 700.0,
+      "max": 700.0
+    },
+    "ratio_factor": 0.3,
+    "weight_t": {
+      "raw": "0.35",
+      "min": 0.35,
+      "max": 0.35
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "350",
+    "motor_kw": {
+      "raw": "11~15",
+      "min": 11.0,
+      "max": 15.0
+    },
+    "air_m3_h": {
+      "raw": "1200",
+      "min": 1200.0,
+      "max": 1200.0
+    },
+    "ratio_factor": 0.7,
+    "weight_t": {
+      "raw": "0.5",
+      "min": 0.5,
+      "max": 0.5
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "410",
+    "motor_kw": {
+      "raw": "22",
+      "min": 22.0,
+      "max": 22.0
+    },
+    "air_m3_h": {
+      "raw": "1800",
+      "min": 1800.0,
+      "max": 1800.0
+    },
+    "ratio_factor": 1.0,
+    "weight_t": {
+      "raw": "0.8",
+      "min": 0.8,
+      "max": 0.8
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "510",
+    "motor_kw": {
+      "raw": "30",
+      "min": 30.0,
+      "max": 30.0
+    },
+    "air_m3_h": {
+      "raw": "3000",
+      "min": 3000.0,
+      "max": 3000.0
+    },
+    "ratio_factor": 1.4,
+    "weight_t": {
+      "raw": "1.0",
+      "min": 1.0,
+      "max": 1.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "710",
+    "motor_kw": {
+      "raw": "45",
+      "min": 45.0,
+      "max": 45.0
+    },
+    "air_m3_h": {
+      "raw": "4500",
+      "min": 4500.0,
+      "max": 4500.0
+    },
+    "ratio_factor": 2.2,
+    "weight_t": {
+      "raw": "1.2",
+      "min": 1.2,
+      "max": 1.2
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "760",
+    "motor_kw": {
+      "raw": "55",
+      "min": 55.0,
+      "max": 55.0
+    },
+    "air_m3_h": {
+      "raw": "5400",
+      "min": 5400.0,
+      "max": 5400.0
+    },
+    "ratio_factor": 2.5,
+    "weight_t": {
+      "raw": "1.5",
+      "min": 1.5,
+      "max": 1.5
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "900",
+    "motor_kw": {
+      "raw": "75~90",
+      "min": 75.0,
+      "max": 90.0
+    },
+    "air_m3_h": {
+      "raw": "8000",
+      "min": 8000.0,
+      "max": 8000.0
+    },
+    "ratio_factor": 4.0,
+    "weight_t": {
+      "raw": "2.5",
+      "min": 2.5,
+      "max": 2.5
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "1000",
+    "motor_kw": {
+      "raw": "90",
+      "min": 90.0,
+      "max": 90.0
+    },
+    "air_m3_h": {
+      "raw": "10000",
+      "min": 10000.0,
+      "max": 10000.0
+    },
+    "ratio_factor": 4.5,
+    "weight_t": {
+      "raw": "3.0",
+      "min": 3.0,
+      "max": 3.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "1100",
+    "motor_kw": {
+      "raw": "110~132",
+      "min": 110.0,
+      "max": 132.0
+    },
+    "air_m3_h": {
+      "raw": "12000",
+      "min": 12000.0,
+      "max": 12000.0
+    },
+    "ratio_factor": 6.0,
+    "weight_t": {
+      "raw": "4.0",
+      "min": 4.0,
+      "max": 4.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "1250",
+    "motor_kw": {
+      "raw": "160~200",
+      "min": 160.0,
+      "max": 200.0
+    },
+    "air_m3_h": {
+      "raw": "16500",
+      "min": 16500.0,
+      "max": 16500.0
+    },
+    "ratio_factor": 7.5,
+    "weight_t": {
+      "raw": "6.0",
+      "min": 6.0,
+      "max": 6.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "1500",
+    "motor_kw": {
+      "raw": "250",
+      "min": 250.0,
+      "max": 250.0
+    },
+    "air_m3_h": {
+      "raw": "22500",
+      "min": 22500.0,
+      "max": 22500.0
+    },
+    "ratio_factor": 10.0,
+    "weight_t": {
+      "raw": "9.0",
+      "min": 9.0,
+      "max": 9.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "2000",
+    "motor_kw": {
+      "raw": "355",
+      "min": 355.0,
+      "max": 355.0
+    },
+    "air_m3_h": {
+      "raw": "36000",
+      "min": 36000.0,
+      "max": 36000.0
+    },
+    "ratio_factor": 16.0,
+    "weight_t": {
+      "raw": "12.0",
+      "min": 12.0,
+      "max": 12.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "280",
+    "motor_kw": {
+      "raw": "7.5",
+      "min": 7.5,
+      "max": 7.5
+    },
+    "air_m3_h": {
+      "raw": "600",
+      "min": 600.0,
+      "max": 600.0
+    },
+    "ratio_factor": 0.4,
+    "weight_t": {
+      "raw": "0.4",
+      "min": 0.4,
+      "max": 0.4
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "400",
+    "motor_kw": {
+      "raw": "22",
+      "min": 22.0,
+      "max": 22.0
+    },
+    "air_m3_h": {
+      "raw": "1800",
+      "min": 1800.0,
+      "max": 1800.0
+    },
+    "ratio_factor": 1.0,
+    "weight_t": {
+      "raw": "0.9",
+      "min": 0.9,
+      "max": 0.9
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "510",
+    "motor_kw": {
+      "raw": "30",
+      "min": 30.0,
+      "max": 30.0
+    },
+    "air_m3_h": {
+      "raw": "3000",
+      "min": 3000.0,
+      "max": 3000.0
+    },
+    "ratio_factor": 1.4,
+    "weight_t": {
+      "raw": "1.1",
+      "min": 1.1,
+      "max": 1.1
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "710",
+    "motor_kw": {
+      "raw": "45",
+      "min": 45.0,
+      "max": 45.0
+    },
+    "air_m3_h": {
+      "raw": "4500",
+      "min": 4500.0,
+      "max": 4500.0
+    },
+    "ratio_factor": 2.2,
+    "weight_t": {
+      "raw": "1.4",
+      "min": 1.4,
+      "max": 1.4
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "1000",
+    "motor_kw": {
+      "raw": "75~90",
+      "min": 75.0,
+      "max": 90.0
+    },
+    "air_m3_h": {
+      "raw": "7500",
+      "min": 7500.0,
+      "max": 7500.0
+    },
+    "ratio_factor": 4.5,
+    "weight_t": {
+      "raw": "3.5",
+      "min": 3.5,
+      "max": 3.5
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "1250",
+    "motor_kw": {
+      "raw": "132~160",
+      "min": 132.0,
+      "max": 160.0
+    },
+    "air_m3_h": {
+      "raw": "12000",
+      "min": 12000.0,
+      "max": 12000.0
+    },
+    "ratio_factor": 7.5,
+    "weight_t": {
+      "raw": "8.0",
+      "min": 8.0,
+      "max": 8.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "1500",
+    "motor_kw": {
+      "raw": "200~250",
+      "min": 200.0,
+      "max": 250.0
+    },
+    "air_m3_h": {
+      "raw": "16500",
+      "min": 16500.0,
+      "max": 16500.0
+    },
+    "ratio_factor": 10.0,
+    "weight_t": {
+      "raw": "12.0",
+      "min": 12.0,
+      "max": 12.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "280",
+    "motor_kw": {
+      "raw": "7.5",
+      "min": 7.5,
+      "max": 7.5
+    },
+    "air_m3_h": {
+      "raw": "600",
+      "min": 600.0,
+      "max": 600.0
+    },
+    "ratio_factor": 0.4,
+    "weight_t": {
+      "raw": "0.35",
+      "min": 0.35,
+      "max": 0.35
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "350",
+    "motor_kw": {
+      "raw": "11",
+      "min": 11.0,
+      "max": 11.0
+    },
+    "air_m3_h": {
+      "raw": "1200",
+      "min": 1200.0,
+      "max": 1200.0
+    },
+    "ratio_factor": 0.6,
+    "weight_t": {
+      "raw": "0.5",
+      "min": 0.5,
+      "max": 0.5
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "450",
+    "motor_kw": {
+      "raw": "22",
+      "min": 22.0,
+      "max": 22.0
+    },
+    "air_m3_h": {
+      "raw": "2400",
+      "min": 2400.0,
+      "max": 2400.0
+    },
+    "ratio_factor": 1.0,
+    "weight_t": {
+      "raw": "0.8",
+      "min": 0.8,
+      "max": 0.8
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "510",
+    "motor_kw": {
+      "raw": "30",
+      "min": 30.0,
+      "max": 30.0
+    },
+    "air_m3_h": {
+      "raw": "3000",
+      "min": 3000.0,
+      "max": 3000.0
+    },
+    "ratio_factor": 1.4,
+    "weight_t": {
+      "raw": "1.0",
+      "min": 1.0,
+      "max": 1.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "710",
+    "motor_kw": {
+      "raw": "45",
+      "min": 45.0,
+      "max": 45.0
+    },
+    "air_m3_h": {
+      "raw": "4500",
+      "min": 4500.0,
+      "max": 4500.0
+    },
+    "ratio_factor": 2.2,
+    "weight_t": {
+      "raw": "1.2",
+      "min": 1.2,
+      "max": 1.2
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "900",
+    "motor_kw": {
+      "raw": "75~90",
+      "min": 75.0,
+      "max": 90.0
+    },
+    "air_m3_h": {
+      "raw": "8000",
+      "min": 8000.0,
+      "max": 8000.0
+    },
+    "ratio_factor": 4.0,
+    "weight_t": {
+      "raw": "2.5",
+      "min": 2.5,
+      "max": 2.5
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "1100",
+    "motor_kw": {
+      "raw": "110~132",
+      "min": 110.0,
+      "max": 132.0
+    },
+    "air_m3_h": {
+      "raw": "12000",
+      "min": 12000.0,
+      "max": 12000.0
+    },
+    "ratio_factor": 6.0,
+    "weight_t": {
+      "raw": "4.0",
+      "min": 4.0,
+      "max": 4.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "400",
+    "motor_kw": {
+      "raw": "22",
+      "min": 22.0,
+      "max": 22.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "500",
+    "motor_kw": {
+      "raw": "30",
+      "min": 30.0,
+      "max": 30.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "630",
+    "motor_kw": {
+      "raw": "37",
+      "min": 37.0,
+      "max": 37.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "800",
+    "motor_kw": {
+      "raw": "55",
+      "min": 55.0,
+      "max": 55.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "1000",
+    "motor_kw": {
+      "raw": "90",
+      "min": 90.0,
+      "max": 90.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "1250",
+    "motor_kw": {
+      "raw": "160~200",
+      "min": 160.0,
+      "max": 200.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "1500",
+    "motor_kw": {
+      "raw": "250",
+      "min": 250.0,
+      "max": 250.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "400",
+    "motor_kw": {
+      "raw": "4",
+      "min": 4.0,
+      "max": 4.0
+    },
+    "air_m3_h": {
+      "raw": "1600",
+      "min": 1600.0,
+      "max": 1600.0
+    },
+    "ratio_factor": 1.0,
+    "weight_t": {
+      "raw": "0.8",
+      "min": 0.8,
+      "max": 0.8
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "500",
+    "motor_kw": {
+      "raw": "5.5",
+      "min": 5.5,
+      "max": 5.5
+    },
+    "air_m3_h": {
+      "raw": "3000",
+      "min": 3000.0,
+      "max": 3000.0
+    },
+    "ratio_factor": 1.4,
+    "weight_t": {
+      "raw": "1.0",
+      "min": 1.0,
+      "max": 1.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "630",
+    "motor_kw": {
+      "raw": "7.5",
+      "min": 7.5,
+      "max": 7.5
+    },
+    "air_m3_h": {
+      "raw": "5400",
+      "min": 5400.0,
+      "max": 5400.0
+    },
+    "ratio_factor": 2.5,
+    "weight_t": {
+      "raw": "1.5",
+      "min": 1.5,
+      "max": 1.5
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "800",
+    "motor_kw": {
+      "raw": "7.5~11",
+      "min": 7.5,
+      "max": 11.0
+    },
+    "air_m3_h": {
+      "raw": "5400",
+      "min": 5400.0,
+      "max": 5400.0
+    },
+    "ratio_factor": 2.5,
+    "weight_t": {
+      "raw": "1.5",
+      "min": 1.5,
+      "max": 1.5
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "1000",
+    "motor_kw": {
+      "raw": "15~22",
+      "min": 15.0,
+      "max": 22.0
+    },
+    "air_m3_h": {
+      "raw": "10000",
+      "min": 10000.0,
+      "max": 10000.0
+    },
+    "ratio_factor": 4.5,
+    "weight_t": {
+      "raw": "3.0",
+      "min": 3.0,
+      "max": 3.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "1250",
+    "motor_kw": {
+      "raw": "22~37",
+      "min": 22.0,
+      "max": 37.0
+    },
+    "air_m3_h": {
+      "raw": "16500",
+      "min": 16500.0,
+      "max": 16500.0
+    },
+    "ratio_factor": 7.5,
+    "weight_t": {
+      "raw": "6.0",
+      "min": 6.0,
+      "max": 6.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "机械粉碎(空气分级磨)",
+    "model": "1500",
+    "motor_kw": {
+      "raw": "37~45",
+      "min": 37.0,
+      "max": 45.0
+    },
+    "air_m3_h": {
+      "raw": "22500",
+      "min": 22500.0,
+      "max": 22500.0
+    },
+    "ratio_factor": 10.0,
+    "weight_t": {
+      "raw": "9.0",
+      "min": 9.0,
+      "max": 9.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW200",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "8",
+      "min": 8.0,
+      "max": 8.0
+    },
+    "cap_basis_um": 3.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW280",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "20",
+      "min": 20.0,
+      "max": 20.0
+    },
+    "cap_basis_um": 3.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "25",
+      "min": 25.0,
+      "max": 25.0
+    },
+    "cap_basis_um": 3.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW520",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "100",
+      "min": 100.0,
+      "max": 100.0
+    },
+    "cap_basis_um": 3.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "150",
+      "min": 150.0,
+      "max": 150.0
+    },
+    "cap_basis_um": 3.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW200",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "12",
+      "min": 12.0,
+      "max": 12.0
+    },
+    "cap_basis_um": 4.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW280",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "30",
+      "min": 30.0,
+      "max": 30.0
+    },
+    "cap_basis_um": 4.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "40",
+      "min": 40.0,
+      "max": 40.0
+    },
+    "cap_basis_um": 4.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW520",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "135",
+      "min": 135.0,
+      "max": 135.0
+    },
+    "cap_basis_um": 4.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "190",
+      "min": 190.0,
+      "max": 190.0
+    },
+    "cap_basis_um": 4.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW200",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "15",
+      "min": 15.0,
+      "max": 15.0
+    },
+    "cap_basis_um": 5.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW280",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "40",
+      "min": 40.0,
+      "max": 40.0
+    },
+    "cap_basis_um": 5.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "55",
+      "min": 55.0,
+      "max": 55.0
+    },
+    "cap_basis_um": 5.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW520",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "165",
+      "min": 165.0,
+      "max": 165.0
+    },
+    "cap_basis_um": 5.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "210",
+      "min": 210.0,
+      "max": 210.0
+    },
+    "cap_basis_um": 5.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "330",
+      "min": 330.0,
+      "max": 330.0
+    },
+    "cap_basis_um": 5.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW200",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "20",
+      "min": 20.0,
+      "max": 20.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW280",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "75",
+      "min": 75.0,
+      "max": 75.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "90",
+      "min": 90.0,
+      "max": 90.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW520",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "200",
+      "min": 200.0,
+      "max": 200.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "250",
+      "min": 250.0,
+      "max": 250.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "370",
+      "min": 370.0,
+      "max": 370.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000",
+    "d97_min_um": 5.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "490",
+      "min": 490.0,
+      "max": 490.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW200",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "35",
+      "min": 35.0,
+      "max": 35.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW280",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "120",
+      "min": 120.0,
+      "max": 120.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "150",
+      "min": 150.0,
+      "max": 150.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW520",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "380",
+      "min": 380.0,
+      "max": 380.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "420",
+      "min": 420.0,
+      "max": 420.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "640",
+      "min": 640.0,
+      "max": 640.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000",
+    "d97_min_um": 5.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "800",
+      "min": 800.0,
+      "max": 800.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW120",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "5",
+      "min": 5.0,
+      "max": 5.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW200",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "45",
+      "min": 45.0,
+      "max": 45.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW280",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "150",
+      "min": 150.0,
+      "max": 150.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "200",
+      "min": 200.0,
+      "max": 200.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW520",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "450",
+      "min": 450.0,
+      "max": 450.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "550",
+      "min": 550.0,
+      "max": 550.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "830",
+      "min": 830.0,
+      "max": 830.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000",
+    "d97_min_um": 5.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1100",
+      "min": 1100.0,
+      "max": 1100.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW200",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "60",
+      "min": 60.0,
+      "max": 60.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW280",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "200",
+      "min": 200.0,
+      "max": 200.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "260",
+      "min": 260.0,
+      "max": 260.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW520",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "620",
+      "min": 620.0,
+      "max": 620.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "730",
+      "min": 730.0,
+      "max": 730.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1100",
+      "min": 1100.0,
+      "max": 1100.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000",
+    "d97_min_um": 5.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1500",
+      "min": 1500.0,
+      "max": 1500.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW120",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "5",
+      "min": 5.0,
+      "max": 5.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW200",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "60",
+      "min": 60.0,
+      "max": 60.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW280",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "200",
+      "min": 200.0,
+      "max": 200.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "260",
+      "min": 260.0,
+      "max": 260.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW520",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "620",
+      "min": 620.0,
+      "max": 620.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "730",
+      "min": 730.0,
+      "max": 730.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1100",
+      "min": 1100.0,
+      "max": 1100.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000",
+    "d97_min_um": 5.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1500",
+      "min": 1500.0,
+      "max": 1500.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW200",
+    "cap_kg_h": {
+      "raw": "70",
+      "min": 70.0,
+      "max": 70.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW280",
+    "cap_kg_h": {
+      "raw": "250",
+      "min": 250.0,
+      "max": 250.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400",
+    "cap_kg_h": {
+      "raw": "310",
+      "min": 310.0,
+      "max": 310.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW520",
+    "cap_kg_h": {
+      "raw": "750",
+      "min": 750.0,
+      "max": 750.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630",
+    "cap_kg_h": {
+      "raw": "850",
+      "min": 850.0,
+      "max": 850.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000",
+    "cap_kg_h": {
+      "raw": "1290",
+      "min": 1290.0,
+      "max": 1290.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW200",
+    "cap_kg_h": {
+      "raw": "90",
+      "min": 90.0,
+      "max": 90.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW280",
+    "cap_kg_h": {
+      "raw": "300",
+      "min": 300.0,
+      "max": 300.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400",
+    "cap_kg_h": {
+      "raw": "390",
+      "min": 390.0,
+      "max": 390.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW520",
+    "cap_kg_h": {
+      "raw": "950",
+      "min": 950.0,
+      "max": 950.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630",
+    "cap_kg_h": {
+      "raw": "1070",
+      "min": 1070.0,
+      "max": 1070.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000",
+    "cap_kg_h": {
+      "raw": "1600",
+      "min": 1600.0,
+      "max": 1600.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW200",
+    "cap_kg_h": {
+      "raw": "100",
+      "min": 100.0,
+      "max": 100.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW280",
+    "cap_kg_h": {
+      "raw": "350",
+      "min": 350.0,
+      "max": 350.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400",
+    "cap_kg_h": {
+      "raw": "440",
+      "min": 440.0,
+      "max": 440.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW520",
+    "cap_kg_h": {
+      "raw": "1050",
+      "min": 1050.0,
+      "max": 1050.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630",
+    "cap_kg_h": {
+      "raw": "1200",
+      "min": 1200.0,
+      "max": 1200.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000",
+    "cap_kg_h": {
+      "raw": "1840",
+      "min": 1840.0,
+      "max": 1840.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW200",
+    "cap_kg_h": {
+      "raw": "100",
+      "min": 100.0,
+      "max": 100.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW280",
+    "cap_kg_h": {
+      "raw": "350",
+      "min": 350.0,
+      "max": 350.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400",
+    "cap_kg_h": {
+      "raw": "440",
+      "min": 440.0,
+      "max": 440.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW520",
+    "cap_kg_h": {
+      "raw": "1050",
+      "min": 1050.0,
+      "max": 1050.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630",
+    "cap_kg_h": {
+      "raw": "1200",
+      "min": 1200.0,
+      "max": 1200.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000",
+    "cap_kg_h": {
+      "raw": "1840",
+      "min": 1840.0,
+      "max": 1840.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/3",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "120",
+      "min": 120.0,
+      "max": 120.0
+    },
+    "cap_basis_um": 4.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/4",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "160",
+      "min": 160.0,
+      "max": 160.0
+    },
+    "cap_basis_um": 4.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/6",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "570",
+      "min": 570.0,
+      "max": 570.0
+    },
+    "cap_basis_um": 4.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/3",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "570",
+      "min": 570.0,
+      "max": 570.0
+    },
+    "cap_basis_um": 4.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/4",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "760",
+      "min": 760.0,
+      "max": 760.0
+    },
+    "cap_basis_um": 4.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/6",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1140",
+      "min": 1140.0,
+      "max": 1140.0
+    },
+    "cap_basis_um": 4.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/3",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "165",
+      "min": 165.0,
+      "max": 165.0
+    },
+    "cap_basis_um": 5.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/4",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "220",
+      "min": 220.0,
+      "max": 220.0
+    },
+    "cap_basis_um": 5.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/6",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "630",
+      "min": 630.0,
+      "max": 630.0
+    },
+    "cap_basis_um": 5.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/3",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "630",
+      "min": 630.0,
+      "max": 630.0
+    },
+    "cap_basis_um": 5.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/4",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "840",
+      "min": 840.0,
+      "max": 840.0
+    },
+    "cap_basis_um": 5.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/6",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1260",
+      "min": 1260.0,
+      "max": 1260.0
+    },
+    "cap_basis_um": 5.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/3",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "990",
+      "min": 990.0,
+      "max": 990.0
+    },
+    "cap_basis_um": 5.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/4",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1320",
+      "min": 1320.0,
+      "max": 1320.0
+    },
+    "cap_basis_um": 5.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/6",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1980",
+      "min": 1980.0,
+      "max": 1980.0
+    },
+    "cap_basis_um": 5.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/3",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "270",
+      "min": 270.0,
+      "max": 270.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/4",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "360",
+      "min": 360.0,
+      "max": 360.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/6",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "750",
+      "min": 750.0,
+      "max": 750.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/3",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "750",
+      "min": 750.0,
+      "max": 750.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/4",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1000",
+      "min": 1000.0,
+      "max": 1000.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/6",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1500",
+      "min": 1500.0,
+      "max": 1500.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/3",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1110",
+      "min": 1110.0,
+      "max": 1110.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/4",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1480",
+      "min": 1480.0,
+      "max": 1480.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/6",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "2200",
+      "min": 2200.0,
+      "max": 2200.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/3",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1470",
+      "min": 1470.0,
+      "max": 1470.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/4",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1960",
+      "min": 1960.0,
+      "max": 1960.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/5",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "2450",
+      "min": 2450.0,
+      "max": 2450.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/6",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "2940",
+      "min": 2940.0,
+      "max": 2940.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/3",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "450",
+      "min": 450.0,
+      "max": 450.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/4",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "600",
+      "min": 600.0,
+      "max": 600.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/6",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1260",
+      "min": 1260.0,
+      "max": 1260.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/3",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1260",
+      "min": 1260.0,
+      "max": 1260.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/4",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1680",
+      "min": 1680.0,
+      "max": 1680.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/6",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "2520",
+      "min": 2520.0,
+      "max": 2520.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/3",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1920",
+      "min": 1920.0,
+      "max": 1920.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/4",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "2560",
+      "min": 2560.0,
+      "max": 2560.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/6",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "3800",
+      "min": 3800.0,
+      "max": 3800.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/3",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "2400",
+      "min": 2400.0,
+      "max": 2400.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/4",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "3200",
+      "min": 3200.0,
+      "max": 3200.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/5",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "4000",
+      "min": 4000.0,
+      "max": 4000.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/6",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "4800",
+      "min": 4800.0,
+      "max": 4800.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/3",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "600",
+      "min": 600.0,
+      "max": 600.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/4",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "800",
+      "min": 800.0,
+      "max": 800.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/6",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1650",
+      "min": 1650.0,
+      "max": 1650.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/3",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1650",
+      "min": 1650.0,
+      "max": 1650.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/4",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "2200",
+      "min": 2200.0,
+      "max": 2200.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/6",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "3300",
+      "min": 3300.0,
+      "max": 3300.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/3",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "2490",
+      "min": 2490.0,
+      "max": 2490.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/4",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "3320",
+      "min": 3320.0,
+      "max": 3320.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/6",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "4900",
+      "min": 4900.0,
+      "max": 4900.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/3",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "3300",
+      "min": 3300.0,
+      "max": 3300.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/4",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "4400",
+      "min": 4400.0,
+      "max": 4400.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/5",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "5500",
+      "min": 5500.0,
+      "max": 5500.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/6",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "6600",
+      "min": 6600.0,
+      "max": 6600.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/3",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "780",
+      "min": 780.0,
+      "max": 780.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/4",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1040",
+      "min": 1040.0,
+      "max": 1040.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/6",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "2190",
+      "min": 2190.0,
+      "max": 2190.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/3",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "2190",
+      "min": 2190.0,
+      "max": 2190.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/4",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "2920",
+      "min": 2920.0,
+      "max": 2920.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/6",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "4380",
+      "min": 4380.0,
+      "max": 4380.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/3",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "3300",
+      "min": 3300.0,
+      "max": 3300.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/4",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "4400",
+      "min": 4400.0,
+      "max": 4400.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/6",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "6600",
+      "min": 6600.0,
+      "max": 6600.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/3",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "4500",
+      "min": 4500.0,
+      "max": 4500.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/4",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "6000",
+      "min": 6000.0,
+      "max": 6000.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/5",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "7500",
+      "min": 7500.0,
+      "max": 7500.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/6",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "9000",
+      "min": 9000.0,
+      "max": 9000.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/3",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "930",
+      "min": 930.0,
+      "max": 930.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/4",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1240",
+      "min": 1240.0,
+      "max": 1240.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/6",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "2550",
+      "min": 2550.0,
+      "max": 2550.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/3",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "2550",
+      "min": 2550.0,
+      "max": 2550.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/4",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "3400",
+      "min": 3400.0,
+      "max": 3400.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/6",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "5100",
+      "min": 5100.0,
+      "max": 5100.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/3",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "3870",
+      "min": 3870.0,
+      "max": 3870.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/4",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "5160",
+      "min": 5160.0,
+      "max": 5160.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/6",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "7700",
+      "min": 7700.0,
+      "max": 7700.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/3",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "5250",
+      "min": 5250.0,
+      "max": 5250.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/4",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "7000",
+      "min": 7000.0,
+      "max": 7000.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/5",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "8750",
+      "min": 8750.0,
+      "max": 8750.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/6",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "10500",
+      "min": 10500.0,
+      "max": 10500.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/3",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1170",
+      "min": 1170.0,
+      "max": 1170.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/4",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1560",
+      "min": 1560.0,
+      "max": 1560.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/6",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "3210",
+      "min": 3210.0,
+      "max": 3210.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/3",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "3210",
+      "min": 3210.0,
+      "max": 3210.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/4",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "4280",
+      "min": 4280.0,
+      "max": 4280.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/6",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "6420",
+      "min": 6420.0,
+      "max": 6420.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/3",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "4800",
+      "min": 4800.0,
+      "max": 4800.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/4",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "6400",
+      "min": 6400.0,
+      "max": 6400.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/6",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "9600",
+      "min": 9600.0,
+      "max": 9600.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/3",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "6450",
+      "min": 6450.0,
+      "max": 6450.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/4",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "8600",
+      "min": 8600.0,
+      "max": 8600.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/5",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "10750",
+      "min": 10750.0,
+      "max": 10750.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/6",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "12900",
+      "min": 12900.0,
+      "max": 12900.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/3",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1170",
+      "min": 1170.0,
+      "max": 1170.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/4",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "1560",
+      "min": 1560.0,
+      "max": 1560.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/6",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "3210",
+      "min": 3210.0,
+      "max": 3210.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/3",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "3210",
+      "min": 3210.0,
+      "max": 3210.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/4",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "4280",
+      "min": 4280.0,
+      "max": 4280.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/6",
+    "d97_min_um": 2.5,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "6420",
+      "min": 6420.0,
+      "max": 6420.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/3",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "4800",
+      "min": 4800.0,
+      "max": 4800.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/4",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "6400",
+      "min": 6400.0,
+      "max": 6400.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/6",
+    "d97_min_um": 3.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "9600",
+      "min": 9600.0,
+      "max": 9600.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/3",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "6450",
+      "min": 6450.0,
+      "max": 6450.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/4",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "8600",
+      "min": 8600.0,
+      "max": 8600.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/5",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "10750",
+      "min": 10750.0,
+      "max": 10750.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/6",
+    "d97_min_um": 4.0,
+    "d97_max_um": 45.0,
+    "cap_kg_h": {
+      "raw": "12900",
+      "min": 12900.0,
+      "max": 12900.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/3",
+    "cap_kg_h": {
+      "raw": "1320",
+      "min": 1320.0,
+      "max": 1320.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/4",
+    "cap_kg_h": {
+      "raw": "1760",
+      "min": 1760.0,
+      "max": 1760.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/6",
+    "cap_kg_h": {
+      "raw": "3600",
+      "min": 3600.0,
+      "max": 3600.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/3",
+    "cap_kg_h": {
+      "raw": "3600",
+      "min": 3600.0,
+      "max": 3600.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/4",
+    "cap_kg_h": {
+      "raw": "4800",
+      "min": 4800.0,
+      "max": 4800.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/6",
+    "cap_kg_h": {
+      "raw": "7200",
+      "min": 7200.0,
+      "max": 7200.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/3",
+    "cap_kg_h": {
+      "raw": "5520",
+      "min": 5520.0,
+      "max": 5520.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/4",
+    "cap_kg_h": {
+      "raw": "7360",
+      "min": 7360.0,
+      "max": 7360.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/6",
+    "cap_kg_h": {
+      "raw": "11000",
+      "min": 11000.0,
+      "max": 11000.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/3",
+    "cap_kg_h": {
+      "raw": "7500",
+      "min": 7500.0,
+      "max": 7500.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/4",
+    "cap_kg_h": {
+      "raw": "10000",
+      "min": 10000.0,
+      "max": 10000.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/5",
+    "cap_kg_h": {
+      "raw": "12500",
+      "min": 12500.0,
+      "max": 12500.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/6",
+    "cap_kg_h": {
+      "raw": "15000",
+      "min": 15000.0,
+      "max": 15000.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/3",
+    "cap_kg_h": {
+      "raw": "1320",
+      "min": 1320.0,
+      "max": 1320.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/4",
+    "cap_kg_h": {
+      "raw": "1760",
+      "min": 1760.0,
+      "max": 1760.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW400/6",
+    "cap_kg_h": {
+      "raw": "3600",
+      "min": 3600.0,
+      "max": 3600.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/3",
+    "cap_kg_h": {
+      "raw": "3600",
+      "min": 3600.0,
+      "max": 3600.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/4",
+    "cap_kg_h": {
+      "raw": "4800",
+      "min": 4800.0,
+      "max": 4800.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW630/6",
+    "cap_kg_h": {
+      "raw": "7200",
+      "min": 7200.0,
+      "max": 7200.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/3",
+    "cap_kg_h": {
+      "raw": "5520",
+      "min": 5520.0,
+      "max": 5520.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/4",
+    "cap_kg_h": {
+      "raw": "7360",
+      "min": 7360.0,
+      "max": 7360.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW800/6",
+    "cap_kg_h": {
+      "raw": "11000",
+      "min": 11000.0,
+      "max": 11000.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/3",
+    "cap_kg_h": {
+      "raw": "7500",
+      "min": 7500.0,
+      "max": 7500.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/4",
+    "cap_kg_h": {
+      "raw": "10000",
+      "min": 10000.0,
+      "max": 10000.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/5",
+    "cap_kg_h": {
+      "raw": "12500",
+      "min": 12500.0,
+      "max": 12500.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FW1000/6",
+    "cap_kg_h": {
+      "raw": "15000",
+      "min": 15000.0,
+      "max": 15000.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL200",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "40",
+      "min": 40.0,
+      "max": 40.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL300",
+    "d97_min_um": 6.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "150",
+      "min": 150.0,
+      "max": 150.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360",
+    "d97_min_um": 6.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "180",
+      "min": 180.0,
+      "max": 180.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "250",
+      "min": 250.0,
+      "max": 250.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL200",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "50",
+      "min": 50.0,
+      "max": 50.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL300",
+    "d97_min_um": 6.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "200",
+      "min": 200.0,
+      "max": 200.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360",
+    "d97_min_um": 6.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "300",
+      "min": 300.0,
+      "max": 300.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "420",
+      "min": 420.0,
+      "max": 420.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL600",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "750",
+      "min": 750.0,
+      "max": 750.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL800/ITC4",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1100",
+      "min": 1100.0,
+      "max": 1100.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL200",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "75",
+      "min": 75.0,
+      "max": 75.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL300",
+    "d97_min_um": 6.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "300",
+      "min": 300.0,
+      "max": 300.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360",
+    "d97_min_um": 6.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "550",
+      "min": 550.0,
+      "max": 550.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "700",
+      "min": 700.0,
+      "max": 700.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL600",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1200",
+      "min": 1200.0,
+      "max": 1200.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL800/ITC4",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "2000",
+      "min": 2000.0,
+      "max": 2000.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL900/ITC5",
+    "d97_min_um": 15.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "2400",
+      "min": 2400.0,
+      "max": 2400.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL200",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "100",
+      "min": 100.0,
+      "max": 100.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL300",
+    "d97_min_um": 6.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "400",
+      "min": 400.0,
+      "max": 400.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360",
+    "d97_min_um": 6.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "780",
+      "min": 780.0,
+      "max": 780.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "900",
+      "min": 900.0,
+      "max": 900.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL600",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1600",
+      "min": 1600.0,
+      "max": 1600.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL800/ITC4",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "2800",
+      "min": 2800.0,
+      "max": 2800.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL900/ITC5",
+    "d97_min_um": 15.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "3400",
+      "min": 3400.0,
+      "max": 3400.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL1000/ITC6",
+    "d97_min_um": 15.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "5000",
+      "min": 5000.0,
+      "max": 5000.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL1200/ITC7",
+    "d97_min_um": 20.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "6000",
+      "min": 6000.0,
+      "max": 6000.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL200",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "125",
+      "min": 125.0,
+      "max": 125.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL300",
+    "d97_min_um": 6.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "500",
+      "min": 500.0,
+      "max": 500.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360",
+    "d97_min_um": 6.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "850",
+      "min": 850.0,
+      "max": 850.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1100",
+      "min": 1100.0,
+      "max": 1100.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL600",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1900",
+      "min": 1900.0,
+      "max": 1900.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL800/ITC4",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "3400",
+      "min": 3400.0,
+      "max": 3400.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL900/ITC5",
+    "d97_min_um": 15.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "4000",
+      "min": 4000.0,
+      "max": 4000.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL1000/ITC6",
+    "d97_min_um": 15.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "6000",
+      "min": 6000.0,
+      "max": 6000.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL1200/ITC7",
+    "d97_min_um": 20.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "7000",
+      "min": 7000.0,
+      "max": 7000.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL200",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "150",
+      "min": 150.0,
+      "max": 150.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL300",
+    "d97_min_um": 6.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "600",
+      "min": 600.0,
+      "max": 600.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360",
+    "d97_min_um": 6.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1000",
+      "min": 1000.0,
+      "max": 1000.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1300",
+      "min": 1300.0,
+      "max": 1300.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL600",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "2300",
+      "min": 2300.0,
+      "max": 2300.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL800/ITC4",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "4000",
+      "min": 4000.0,
+      "max": 4000.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL900/ITC5",
+    "d97_min_um": 15.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "5000",
+      "min": 5000.0,
+      "max": 5000.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL1000/ITC6",
+    "d97_min_um": 15.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "7500",
+      "min": 7500.0,
+      "max": 7500.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL1200/ITC7",
+    "d97_min_um": 20.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "9000",
+      "min": 9000.0,
+      "max": 9000.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL200",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "150",
+      "min": 150.0,
+      "max": 150.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL300",
+    "d97_min_um": 6.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "600",
+      "min": 600.0,
+      "max": 600.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360",
+    "d97_min_um": 6.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1000",
+      "min": 1000.0,
+      "max": 1000.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1300",
+      "min": 1300.0,
+      "max": 1300.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL600",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "2300",
+      "min": 2300.0,
+      "max": 2300.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL800/ITC4",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "4000",
+      "min": 4000.0,
+      "max": 4000.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL900/ITC5",
+    "d97_min_um": 15.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "5000",
+      "min": 5000.0,
+      "max": 5000.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL1000/ITC6",
+    "d97_min_um": 15.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "7500",
+      "min": 7500.0,
+      "max": 7500.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL1200/ITC7",
+    "d97_min_um": 20.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "9000",
+      "min": 9000.0,
+      "max": 9000.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL1500/ITC8",
+    "d97_min_um": 25.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "15000-30000",
+      "min": 15000.0,
+      "max": 30000.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL2000/ITC9",
+    "d97_min_um": 25.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "20000-50000",
+      "min": 20000.0,
+      "max": 50000.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/3",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "540",
+      "min": 540.0,
+      "max": 540.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/4",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "720",
+      "min": 720.0,
+      "max": 720.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/6",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1080",
+      "min": 1080.0,
+      "max": 1080.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450/3",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "750",
+      "min": 750.0,
+      "max": 750.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450/4",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1000",
+      "min": 1000.0,
+      "max": 1000.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "F450/6",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1500",
+      "min": 1500.0,
+      "max": 1500.0
+    },
+    "cap_basis_um": 6.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/3",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "900",
+      "min": 900.0,
+      "max": 900.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/4",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1200",
+      "min": 1200.0,
+      "max": 1200.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/6",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1800",
+      "min": 1800.0,
+      "max": 1800.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450/3",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1260",
+      "min": 1260.0,
+      "max": 1260.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450/4",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1680",
+      "min": 1680.0,
+      "max": 1680.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "F450/6",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "2520",
+      "min": 2520.0,
+      "max": 2520.0
+    },
+    "cap_basis_um": 8.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/3",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1650",
+      "min": 1650.0,
+      "max": 1650.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/4",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "2200",
+      "min": 2200.0,
+      "max": 2200.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/6",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "3300",
+      "min": 3300.0,
+      "max": 3300.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450/3",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "2100",
+      "min": 2100.0,
+      "max": 2100.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450/4",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "2800",
+      "min": 2800.0,
+      "max": 2800.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "F450/6",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "4200",
+      "min": 4200.0,
+      "max": 4200.0
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/3",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "2340",
+      "min": 2340.0,
+      "max": 2340.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/4",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "3120",
+      "min": 3120.0,
+      "max": 3120.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/6",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "4680",
+      "min": 4680.0,
+      "max": 4680.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450/3",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "2700",
+      "min": 2700.0,
+      "max": 2700.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450/4",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "3600",
+      "min": 3600.0,
+      "max": 3600.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "F450/6",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "5400",
+      "min": 5400.0,
+      "max": 5400.0
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/3",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "2550",
+      "min": 2550.0,
+      "max": 2550.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/4",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "3400",
+      "min": 3400.0,
+      "max": 3400.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/6",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "5100",
+      "min": 5100.0,
+      "max": 5100.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450/3",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "3300",
+      "min": 3300.0,
+      "max": 3300.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450/4",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "4400",
+      "min": 4400.0,
+      "max": 4400.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "F450/6",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "6600",
+      "min": 6600.0,
+      "max": 6600.0
+    },
+    "cap_basis_um": 20.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/3",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "3000",
+      "min": 3000.0,
+      "max": 3000.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/4",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "4000",
+      "min": 4000.0,
+      "max": 4000.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/6",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "6000",
+      "min": 6000.0,
+      "max": 6000.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450/3",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "3900",
+      "min": 3900.0,
+      "max": 3900.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450/4",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "5200",
+      "min": 5200.0,
+      "max": 5200.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "F450/6",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "7800",
+      "min": 7800.0,
+      "max": 7800.0
+    },
+    "cap_basis_um": 32.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/3",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "3900",
+      "min": 3900.0,
+      "max": 3900.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/4",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "5200",
+      "min": 5200.0,
+      "max": 5200.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/6",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "7800",
+      "min": 7800.0,
+      "max": 7800.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450/3",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "4500",
+      "min": 4500.0,
+      "max": 4500.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450/4",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "4500",
+      "min": 4500.0,
+      "max": 4500.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "F450/6",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "9000",
+      "min": 9000.0,
+      "max": 9000.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/3",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "3900",
+      "min": 3900.0,
+      "max": 3900.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/4",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "5200",
+      "min": 5200.0,
+      "max": 5200.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL360/6",
+    "d97_min_um": 5.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "7800",
+      "min": 7800.0,
+      "max": 7800.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450/3",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "4500",
+      "min": 4500.0,
+      "max": 4500.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "FL450/4",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "4500",
+      "min": 4500.0,
+      "max": 4500.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "气流分级机/线",
+    "model": "F450/6",
+    "d97_min_um": 8.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "9000",
+      "min": 9000.0,
+      "max": 9000.0
+    },
+    "cap_basis_um": 45.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "160",
+    "motor_kw": {
+      "raw": "4",
+      "min": 4.0,
+      "max": 4.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "250",
+    "motor_kw": {
+      "raw": "7.5",
+      "min": 7.5,
+      "max": 7.5
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "360",
+    "motor_kw": {
+      "raw": "22",
+      "min": 22.0,
+      "max": 22.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "500",
+    "motor_kw": {
+      "raw": "37",
+      "min": 37.0,
+      "max": 37.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "630",
+    "motor_kw": {
+      "raw": "45",
+      "min": 45.0,
+      "max": 45.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "800",
+    "motor_kw": {
+      "raw": "55",
+      "min": 55.0,
+      "max": 55.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "1000",
+    "motor_kw": {
+      "raw": "75",
+      "min": 75.0,
+      "max": 75.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "160",
+    "motor_kw": {
+      "raw": "4",
+      "min": 4.0,
+      "max": 4.0
+    },
+    "air_m3_h": {
+      "raw": "360",
+      "min": 360.0,
+      "max": 360.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "250",
+    "motor_kw": {
+      "raw": "7.5",
+      "min": 7.5,
+      "max": 7.5
+    },
+    "air_m3_h": {
+      "raw": "1000",
+      "min": 1000.0,
+      "max": 1000.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "360",
+    "motor_kw": {
+      "raw": "22",
+      "min": 22.0,
+      "max": 22.0
+    },
+    "air_m3_h": {
+      "raw": "2400",
+      "min": 2400.0,
+      "max": 2400.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "500",
+    "motor_kw": {
+      "raw": "37",
+      "min": 37.0,
+      "max": 37.0
+    },
+    "air_m3_h": {
+      "raw": "3200",
+      "min": 3200.0,
+      "max": 3200.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "630",
+    "motor_kw": {
+      "raw": "55",
+      "min": 55.0,
+      "max": 55.0
+    },
+    "air_m3_h": {
+      "raw": "5700",
+      "min": 5700.0,
+      "max": 5700.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "800",
+    "motor_kw": {
+      "raw": "75",
+      "min": 75.0,
+      "max": 75.0
+    },
+    "air_m3_h": {
+      "raw": "7500",
+      "min": 7500.0,
+      "max": 7500.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "1000",
+    "motor_kw": {
+      "raw": "90",
+      "min": 90.0,
+      "max": 90.0
+    },
+    "air_m3_h": {
+      "raw": "10000",
+      "min": 10000.0,
+      "max": 10000.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "锤式磨",
+    "model": "CUM-160F",
+    "d97_min_um": 20.0,
+    "d97_max_um": 325.0,
+    "cap_kg_h": {
+      "raw": "5~50",
+      "min": 5.0,
+      "max": 50.0
+    },
+    "motor_kw": {
+      "raw": "3~4",
+      "min": 3.0,
+      "max": 4.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "锤式磨",
+    "model": "CUM-250F",
+    "cap_kg_h": {
+      "raw": "15~200",
+      "min": 15.0,
+      "max": 200.0
+    },
+    "motor_kw": {
+      "raw": "5.5~7.5",
+      "min": 5.5,
+      "max": 7.5
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "锤式磨",
+    "model": "CUM-360F",
+    "cap_kg_h": {
+      "raw": "25~500",
+      "min": 25.0,
+      "max": 500.0
+    },
+    "motor_kw": {
+      "raw": "11~15",
+      "min": 11.0,
+      "max": 15.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "转子磨/蜂巢磨",
+    "model": "ULM350-G",
+    "motor_kw": {
+      "raw": "30",
+      "min": 30.0,
+      "max": 30.0
+    },
+    "weight_t": {
+      "raw": "1.4",
+      "min": 1.4,
+      "max": 1.4
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "转子磨/蜂巢磨",
+    "model": "ULM500G",
+    "motor_kw": {
+      "raw": "55",
+      "min": 55.0,
+      "max": 55.0
+    },
+    "weight_t": {
+      "raw": "2.0",
+      "min": 2.0,
+      "max": 2.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "转子磨/蜂巢磨",
+    "model": "ULM750G",
+    "motor_kw": {
+      "raw": "90",
+      "min": 90.0,
+      "max": 90.0
+    },
+    "weight_t": {
+      "raw": "4.0",
+      "min": 4.0,
+      "max": 4.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "转子磨/蜂巢磨",
+    "model": "ULM1000G",
+    "motor_kw": {
+      "raw": "110~132",
+      "min": 110.0,
+      "max": 132.0
+    },
+    "weight_t": {
+      "raw": "6.0",
+      "min": 6.0,
+      "max": 6.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "转子磨/蜂巢磨",
+    "model": "ULM1250G",
+    "motor_kw": {
+      "raw": "160~200",
+      "min": 160.0,
+      "max": 200.0
+    },
+    "weight_t": {
+      "raw": "8.0",
+      "min": 8.0,
+      "max": 8.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "转子磨/蜂巢磨",
+    "model": "ULM1500G",
+    "motor_kw": {
+      "raw": "250~315",
+      "min": 250.0,
+      "max": 315.0
+    },
+    "weight_t": {
+      "raw": "13.0",
+      "min": 13.0,
+      "max": 13.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "转子磨/蜂巢磨",
+    "model": "ULM2000G",
+    "motor_kw": {
+      "raw": "315~355",
+      "min": 315.0,
+      "max": 355.0
+    },
+    "weight_t": {
+      "raw": "18.0",
+      "min": 18.0,
+      "max": 18.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "涡流磨(改性/打散)",
+    "model": "300",
+    "motor_kw": {
+      "raw": "22",
+      "min": 22.0,
+      "max": 22.0
+    },
+    "air_m3_h": {
+      "raw": "1200",
+      "min": 1200.0,
+      "max": 1200.0
+    },
+    "ratio_factor": 1.0,
+    "weight_t": {
+      "raw": "0.6",
+      "min": 0.6,
+      "max": 0.6
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "涡流磨(改性/打散)",
+    "model": "500",
+    "motor_kw": {
+      "raw": "45",
+      "min": 45.0,
+      "max": 45.0
+    },
+    "air_m3_h": {
+      "raw": "2100",
+      "min": 2100.0,
+      "max": 2100.0
+    },
+    "ratio_factor": 2.2,
+    "weight_t": {
+      "raw": "1.2",
+      "min": 1.2,
+      "max": 1.2
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "涡流磨(改性/打散)",
+    "model": "750",
+    "motor_kw": {
+      "raw": "90",
+      "min": 90.0,
+      "max": 90.0
+    },
+    "air_m3_h": {
+      "raw": "3300",
+      "min": 3300.0,
+      "max": 3300.0
+    },
+    "ratio_factor": 4.5,
+    "weight_t": {
+      "raw": "2.5",
+      "min": 2.5,
+      "max": 2.5
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "涡流磨(改性/打散)",
+    "model": "1000",
+    "motor_kw": {
+      "raw": "110",
+      "min": 110.0,
+      "max": 110.0
+    },
+    "air_m3_h": {
+      "raw": "4500",
+      "min": 4500.0,
+      "max": 4500.0
+    },
+    "ratio_factor": 6.0,
+    "weight_t": {
+      "raw": "3.0",
+      "min": 3.0,
+      "max": 3.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "涡流磨(改性/打散)",
+    "model": "1250",
+    "motor_kw": {
+      "raw": "132~160",
+      "min": 132.0,
+      "max": 160.0
+    },
+    "air_m3_h": {
+      "raw": "5100",
+      "min": 5100.0,
+      "max": 5100.0
+    },
+    "ratio_factor": 8.0,
+    "weight_t": {
+      "raw": "4.0",
+      "min": 4.0,
+      "max": 4.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "涡流磨(改性/打散)",
+    "model": "1500",
+    "motor_kw": {
+      "raw": "160~200",
+      "min": 160.0,
+      "max": 200.0
+    },
+    "air_m3_h": {
+      "raw": "6500",
+      "min": 6500.0,
+      "max": 6500.0
+    },
+    "ratio_factor": 10.0,
+    "weight_t": {
+      "raw": "6.0",
+      "min": 6.0,
+      "max": 6.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "振动磨",
+    "model": "MZ10",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1-5",
+      "min": 1.0,
+      "max": 5.0
+    },
+    "motor_kw": {
+      "raw": "0.75",
+      "min": 0.75,
+      "max": 0.75
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "振动磨",
+    "model": "MZ30",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "5-20",
+      "min": 5.0,
+      "max": 20.0
+    },
+    "motor_kw": {
+      "raw": "1.5",
+      "min": 1.5,
+      "max": 1.5
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "振动磨",
+    "model": "MZ50",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "10-50",
+      "min": 10.0,
+      "max": 50.0
+    },
+    "motor_kw": {
+      "raw": "2.2",
+      "min": 2.2,
+      "max": 2.2
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "振动磨",
+    "model": "MZ100",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "20-150",
+      "min": 20.0,
+      "max": 150.0
+    },
+    "motor_kw": {
+      "raw": "3.7",
+      "min": 3.7,
+      "max": 3.7
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "振动磨",
+    "model": "MZ200",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "50-300",
+      "min": 50.0,
+      "max": 300.0
+    },
+    "motor_kw": {
+      "raw": "7.5",
+      "min": 7.5,
+      "max": 7.5
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "振动磨",
+    "model": "MZ300",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "100-500",
+      "min": 100.0,
+      "max": 500.0
+    },
+    "motor_kw": {
+      "raw": "11",
+      "min": 11.0,
+      "max": 11.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "振动磨",
+    "model": "MZ500",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "150-800",
+      "min": 150.0,
+      "max": 800.0
+    },
+    "motor_kw": {
+      "raw": "15",
+      "min": 15.0,
+      "max": 15.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "振动磨",
+    "model": "MZ100",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "100-200",
+      "min": 100.0,
+      "max": 200.0
+    },
+    "motor_kw": {
+      "raw": "15",
+      "min": 15.0,
+      "max": 15.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "振动磨",
+    "model": "MZ300",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "200-300",
+      "min": 200.0,
+      "max": 300.0
+    },
+    "motor_kw": {
+      "raw": "45",
+      "min": 45.0,
+      "max": 45.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "振动磨",
+    "model": "MZ500",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "300-600",
+      "min": 300.0,
+      "max": 600.0
+    },
+    "motor_kw": {
+      "raw": "55",
+      "min": 55.0,
+      "max": 55.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "振动磨",
+    "model": "MZ600",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "400-800",
+      "min": 400.0,
+      "max": 800.0
+    },
+    "motor_kw": {
+      "raw": "75",
+      "min": 75.0,
+      "max": 75.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "振动磨",
+    "model": "MZ800",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "500-1000",
+      "min": 500.0,
+      "max": 1000.0
+    },
+    "motor_kw": {
+      "raw": "90",
+      "min": 90.0,
+      "max": 90.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "振动磨",
+    "model": "MZ1000",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "800-1500",
+      "min": 800.0,
+      "max": 1500.0
+    },
+    "motor_kw": {
+      "raw": "110",
+      "min": 110.0,
+      "max": 110.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "振动磨",
+    "model": "MZ1200",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "1000-1800",
+      "min": 1000.0,
+      "max": 1800.0
+    },
+    "motor_kw": {
+      "raw": "150",
+      "min": 150.0,
+      "max": 150.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "振动磨",
+    "model": "MZ2000",
+    "d97_min_um": 10.0,
+    "d97_max_um": 150.0,
+    "cap_kg_h": {
+      "raw": "2000-3000",
+      "min": 2000.0,
+      "max": 3000.0
+    },
+    "motor_kw": {
+      "raw": "220",
+      "min": 220.0,
+      "max": 220.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "涡流磨(改性/打散)",
+    "model": "RTM-750",
+    "cap_kg_h": {
+      "raw": "2000-2500kg/h",
+      "min": 2000.0,
+      "max": 2500.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "CUM-P200",
+    "cap_kg_h": {
+      "raw": "300kg/h"
+    },
+    "cap_basis_um": 5.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "CUM-P400",
+    "cap_kg_h": {
+      "raw": "700kg/h"
+    },
+    "cap_basis_um": 5.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "CUM-P630",
+    "cap_kg_h": {
+      "raw": "1800kg/h"
+    },
+    "cap_basis_um": 5.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "CUM-P800",
+    "cap_kg_h": {
+      "raw": "3000kg/h"
+    },
+    "cap_basis_um": 5.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "CUM-P200",
+    "cap_kg_h": {
+      "raw": "500kg/h"
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "CUM-P400",
+    "cap_kg_h": {
+      "raw": "1300kg/h"
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "CUM-P630",
+    "cap_kg_h": {
+      "raw": "3300kg/h"
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "CUM-P800",
+    "cap_kg_h": {
+      "raw": "5800kg/h"
+    },
+    "cap_basis_um": 10.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "CUM-P200",
+    "cap_kg_h": {
+      "raw": "600kg/h"
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "CUM-P400",
+    "cap_kg_h": {
+      "raw": "1600kg/h"
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "CUM-P630",
+    "cap_kg_h": {
+      "raw": "4000kg/h"
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "CUM-P800",
+    "cap_kg_h": {
+      "raw": "7200kg/h"
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "CUM-P200",
+    "cap_kg_h": {
+      "raw": "600kg/h"
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "CUM-P400",
+    "cap_kg_h": {
+      "raw": "1600kg/h"
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "CUM-P630",
+    "cap_kg_h": {
+      "raw": "4000kg/h"
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "针盘磨",
+    "model": "CUM-P800",
+    "cap_kg_h": {
+      "raw": "7200kg/h"
+    },
+    "cap_basis_um": 15.0,
+    "source": "manual-docx"
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM1830",
+    "cap_kg_h": {
+      "raw": "2.7",
+      "min": 2700.0,
+      "max": 2700.0
+    },
+    "cap_basis_um": 15.0,
+    "motor_kw": {
+      "raw": "220",
+      "min": 220.0,
+      "max": 220.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2200",
+    "cap_kg_h": {
+      "raw": "4.0",
+      "min": 4000.0,
+      "max": 4000.0
+    },
+    "cap_basis_um": 15.0,
+    "motor_kw": {
+      "raw": "320",
+      "min": 320.0,
+      "max": 320.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2400",
+    "cap_kg_h": {
+      "raw": "5.4",
+      "min": 5400.0,
+      "max": 5400.0
+    },
+    "cap_basis_um": 15.0,
+    "motor_kw": {
+      "raw": "450",
+      "min": 450.0,
+      "max": 450.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2600",
+    "cap_kg_h": {
+      "raw": "8.0",
+      "min": 8000.0,
+      "max": 8000.0
+    },
+    "cap_basis_um": 15.0,
+    "motor_kw": {
+      "raw": "630",
+      "min": 630.0,
+      "max": 630.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2800",
+    "cap_kg_h": {
+      "raw": "9.4",
+      "min": 9400.0,
+      "max": 9400.0
+    },
+    "cap_basis_um": 15.0,
+    "motor_kw": {
+      "raw": "710",
+      "min": 710.0,
+      "max": 710.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM3000",
+    "cap_kg_h": {
+      "raw": "11",
+      "min": 11000.0,
+      "max": 11000.0
+    },
+    "cap_basis_um": 15.0,
+    "motor_kw": {
+      "raw": "800",
+      "min": 800.0,
+      "max": 800.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM1830",
+    "cap_kg_h": {
+      "raw": "2.0",
+      "min": 2000.0,
+      "max": 2000.0
+    },
+    "cap_basis_um": 10.0,
+    "motor_kw": {
+      "raw": "220",
+      "min": 220.0,
+      "max": 220.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2200",
+    "cap_kg_h": {
+      "raw": "3.0",
+      "min": 3000.0,
+      "max": 3000.0
+    },
+    "cap_basis_um": 10.0,
+    "motor_kw": {
+      "raw": "320",
+      "min": 320.0,
+      "max": 320.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2400",
+    "cap_kg_h": {
+      "raw": "4.0",
+      "min": 4000.0,
+      "max": 4000.0
+    },
+    "cap_basis_um": 10.0,
+    "motor_kw": {
+      "raw": "450",
+      "min": 450.0,
+      "max": 450.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2600",
+    "cap_kg_h": {
+      "raw": "6.0",
+      "min": 6000.0,
+      "max": 6000.0
+    },
+    "cap_basis_um": 10.0,
+    "motor_kw": {
+      "raw": "630",
+      "min": 630.0,
+      "max": 630.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2800",
+    "cap_kg_h": {
+      "raw": "7.0",
+      "min": 7000.0,
+      "max": 7000.0
+    },
+    "cap_basis_um": 10.0,
+    "motor_kw": {
+      "raw": "710",
+      "min": 710.0,
+      "max": 710.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM3000",
+    "cap_kg_h": {
+      "raw": "8.0",
+      "min": 8000.0,
+      "max": 8000.0
+    },
+    "cap_basis_um": 10.0,
+    "motor_kw": {
+      "raw": "800",
+      "min": 800.0,
+      "max": 800.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM1830",
+    "cap_kg_h": {
+      "raw": "0.9",
+      "min": 900.0,
+      "max": 900.0
+    },
+    "cap_basis_um": 5.0,
+    "motor_kw": {
+      "raw": "220",
+      "min": 220.0,
+      "max": 220.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2200",
+    "cap_kg_h": {
+      "raw": "1.3",
+      "min": 1300.0,
+      "max": 1300.0
+    },
+    "cap_basis_um": 5.0,
+    "motor_kw": {
+      "raw": "320",
+      "min": 320.0,
+      "max": 320.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2400",
+    "cap_kg_h": {
+      "raw": "1.8",
+      "min": 1800.0,
+      "max": 1800.0
+    },
+    "cap_basis_um": 5.0,
+    "motor_kw": {
+      "raw": "450",
+      "min": 450.0,
+      "max": 450.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2600",
+    "cap_kg_h": {
+      "raw": "2.7",
+      "min": 2700.0,
+      "max": 2700.0
+    },
+    "cap_basis_um": 5.0,
+    "motor_kw": {
+      "raw": "630",
+      "min": 630.0,
+      "max": 630.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2800",
+    "cap_kg_h": {
+      "raw": "3.0",
+      "min": 3000.0,
+      "max": 3000.0
+    },
+    "cap_basis_um": 5.0,
+    "motor_kw": {
+      "raw": "710",
+      "min": 710.0,
+      "max": 710.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM3000",
+    "cap_kg_h": {
+      "raw": "3.6",
+      "min": 3600.0,
+      "max": 3600.0
+    },
+    "cap_basis_um": 5.0,
+    "motor_kw": {
+      "raw": "800",
+      "min": 800.0,
+      "max": 800.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM1830",
+    "cap_kg_h": {
+      "raw": "0.9",
+      "min": 900.0,
+      "max": 900.0
+    },
+    "cap_basis_um": 5.0,
+    "motor_kw": {
+      "raw": "220",
+      "min": 220.0,
+      "max": 220.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2200",
+    "cap_kg_h": {
+      "raw": "1.3",
+      "min": 1300.0,
+      "max": 1300.0
+    },
+    "cap_basis_um": 5.0,
+    "motor_kw": {
+      "raw": "320",
+      "min": 320.0,
+      "max": 320.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2400",
+    "cap_kg_h": {
+      "raw": "1.8",
+      "min": 1800.0,
+      "max": 1800.0
+    },
+    "cap_basis_um": 5.0,
+    "motor_kw": {
+      "raw": "450",
+      "min": 450.0,
+      "max": 450.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2600",
+    "cap_kg_h": {
+      "raw": "2.7",
+      "min": 2700.0,
+      "max": 2700.0
+    },
+    "cap_basis_um": 5.0,
+    "motor_kw": {
+      "raw": "630",
+      "min": 630.0,
+      "max": 630.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2800",
+    "cap_kg_h": {
+      "raw": "3.0",
+      "min": 3000.0,
+      "max": 3000.0
+    },
+    "cap_basis_um": 5.0,
+    "motor_kw": {
+      "raw": "710",
+      "min": 710.0,
+      "max": 710.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM3000",
+    "cap_kg_h": {
+      "raw": "3.6",
+      "min": 3600.0,
+      "max": 3600.0
+    },
+    "cap_basis_um": 5.0,
+    "motor_kw": {
+      "raw": "800",
+      "min": 800.0,
+      "max": 800.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM1570",
+    "cap_kg_h": {
+      "raw": "1.0",
+      "min": 1000.0,
+      "max": 1000.0
+    },
+    "cap_basis_um": 45.0,
+    "motor_kw": {
+      "raw": "75",
+      "min": 75.0,
+      "max": 75.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM1830",
+    "cap_kg_h": {
+      "raw": "2.0",
+      "min": 2000.0,
+      "max": 2000.0
+    },
+    "cap_basis_um": 45.0,
+    "motor_kw": {
+      "raw": "160",
+      "min": 160.0,
+      "max": 160.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2200",
+    "cap_kg_h": {
+      "raw": "3.0",
+      "min": 3000.0,
+      "max": 3000.0
+    },
+    "cap_basis_um": 45.0,
+    "motor_kw": {
+      "raw": "245",
+      "min": 245.0,
+      "max": 245.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2400",
+    "cap_kg_h": {
+      "raw": "4.5",
+      "min": 4500.0,
+      "max": 4500.0
+    },
+    "cap_basis_um": 45.0,
+    "motor_kw": {
+      "raw": "320",
+      "min": 320.0,
+      "max": 320.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2600",
+    "cap_kg_h": {
+      "raw": "6.7",
+      "min": 6700.0,
+      "max": 6700.0
+    },
+    "cap_basis_um": 45.0,
+    "motor_kw": {
+      "raw": "560",
+      "min": 560.0,
+      "max": 560.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM1570",
+    "cap_kg_h": {
+      "raw": "0.5",
+      "min": 500.0,
+      "max": 500.0
+    },
+    "cap_basis_um": 15.0,
+    "motor_kw": {
+      "raw": "75",
+      "min": 75.0,
+      "max": 75.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM1830",
+    "cap_kg_h": {
+      "raw": "1.0",
+      "min": 1000.0,
+      "max": 1000.0
+    },
+    "cap_basis_um": 15.0,
+    "motor_kw": {
+      "raw": "160",
+      "min": 160.0,
+      "max": 160.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2200",
+    "cap_kg_h": {
+      "raw": "1.6",
+      "min": 1600.0,
+      "max": 1600.0
+    },
+    "cap_basis_um": 15.0,
+    "motor_kw": {
+      "raw": "245",
+      "min": 245.0,
+      "max": 245.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2400",
+    "cap_kg_h": {
+      "raw": "2.7",
+      "min": 2700.0,
+      "max": 2700.0
+    },
+    "cap_basis_um": 15.0,
+    "motor_kw": {
+      "raw": "320",
+      "min": 320.0,
+      "max": 320.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2600",
+    "cap_kg_h": {
+      "raw": "3.4",
+      "min": 3400.0,
+      "max": 3400.0
+    },
+    "cap_basis_um": 15.0,
+    "motor_kw": {
+      "raw": "560",
+      "min": 560.0,
+      "max": 560.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM1570",
+    "cap_kg_h": {
+      "raw": "0.35",
+      "min": 350.0,
+      "max": 350.0
+    },
+    "cap_basis_um": 10.0,
+    "motor_kw": {
+      "raw": "75",
+      "min": 75.0,
+      "max": 75.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM1830",
+    "cap_kg_h": {
+      "raw": "0.75",
+      "min": 750.0,
+      "max": 750.0
+    },
+    "cap_basis_um": 10.0,
+    "motor_kw": {
+      "raw": "160",
+      "min": 160.0,
+      "max": 160.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2200",
+    "cap_kg_h": {
+      "raw": "1.0",
+      "min": 1000.0,
+      "max": 1000.0
+    },
+    "cap_basis_um": 10.0,
+    "motor_kw": {
+      "raw": "245",
+      "min": 245.0,
+      "max": 245.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2400",
+    "cap_kg_h": {
+      "raw": "1.5",
+      "min": 1500.0,
+      "max": 1500.0
+    },
+    "cap_basis_um": 10.0,
+    "motor_kw": {
+      "raw": "320",
+      "min": 320.0,
+      "max": 320.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM1570",
+    "cap_kg_h": {
+      "raw": "0.35",
+      "min": 350.0,
+      "max": 350.0
+    },
+    "cap_basis_um": 10.0,
+    "motor_kw": {
+      "raw": "75",
+      "min": 75.0,
+      "max": 75.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM1830",
+    "cap_kg_h": {
+      "raw": "0.75",
+      "min": 750.0,
+      "max": 750.0
+    },
+    "cap_basis_um": 10.0,
+    "motor_kw": {
+      "raw": "160",
+      "min": 160.0,
+      "max": 160.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2200",
+    "cap_kg_h": {
+      "raw": "1.0",
+      "min": 1000.0,
+      "max": 1000.0
+    },
+    "cap_basis_um": 10.0,
+    "motor_kw": {
+      "raw": "245",
+      "min": 245.0,
+      "max": 245.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2400",
+    "cap_kg_h": {
+      "raw": "1.5",
+      "min": 1500.0,
+      "max": 1500.0
+    },
+    "cap_basis_um": 10.0,
+    "motor_kw": {
+      "raw": "320",
+      "min": 320.0,
+      "max": 320.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "球磨分级线",
+    "model": "IBM2600",
+    "cap_kg_h": {
+      "raw": "3.4",
+      "min": 3400.0,
+      "max": 3400.0
+    },
+    "cap_basis_um": 15.0,
+    "motor_kw": {
+      "raw": "560",
+      "min": 560.0,
+      "max": 560.0
+    },
+    "source": "manual-docx",
+    "flags": [
+      "unit_unverified"
+    ]
+  },
+  {
+    "family": "CSM-T 打散机",
+    "model": "CSM-280T",
+    "cap_kg_h": {
+      "raw": "2~100",
+      "min": 2.0,
+      "max": 100.0
+    },
+    "air_m3_h": {
+      "raw": "700",
+      "min": 700.0,
+      "max": 700.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "CSM-T 打散机",
+    "model": "CSM-350T",
+    "cap_kg_h": {
+      "raw": "10~400",
+      "min": 10.0,
+      "max": 400.0
+    },
+    "air_m3_h": {
+      "raw": "900",
+      "min": 900.0,
+      "max": 900.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "CSM-T 打散机",
+    "model": "CSM-510T",
+    "cap_kg_h": {
+      "raw": "15~600",
+      "min": 15.0,
+      "max": 600.0
+    },
+    "air_m3_h": {
+      "raw": "3000",
+      "min": 3000.0,
+      "max": 3000.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "CSM-T 打散机",
+    "model": "CSM-710T",
+    "cap_kg_h": {
+      "raw": "30~1200",
+      "min": 30.0,
+      "max": 1200.0
+    },
+    "air_m3_h": {
+      "raw": "5400",
+      "min": 5400.0,
+      "max": 5400.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "CSM-T 打散机",
+    "model": "CSM-1100T",
+    "cap_kg_h": {
+      "raw": "60~1500",
+      "min": 60.0,
+      "max": 1500.0
+    },
+    "air_m3_h": {
+      "raw": "10000",
+      "min": 10000.0,
+      "max": 10000.0
+    },
+    "source": "manual-docx"
+  },
+  {
+    "family": "CSM-T 打散机",
+    "model": "CSM-1250T",
+    "cap_kg_h": {
+      "raw": "300~3000",
+      "min": 300.0,
+      "max": 3000.0
+    },
+    "air_m3_h": {
+      "raw": "15000",
+      "min": 15000.0,
+      "max": 15000.0
+    },
+    "source": "manual-docx"
+  }
+]
