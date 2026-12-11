@@ -1,6 +1,6 @@
 # powder-equipment-selector - one-line installer for WorkBuddy
 #
-#   irm https://cdn.jsdelivr.net/gh/3698688050-pixel/workbuddy-powder-skill@main/dist/install.ps1 | iex
+#   irm https://cdn.jsdelivr.net/gh/3698688050-pixel/workbuddy-powder-skill@v1.1.0/dist/install.ps1 | iex
 #
 # Works two ways:
 #   - piped (irm ... | iex): downloads the zip from the URLs below
@@ -12,10 +12,11 @@ $ErrorActionPreference = 'Stop'
 try { [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor 3072 } catch {}
 
 $EXPERT  = 'powder-equipment-selector'
-$VERSION = '1.0.0'
+$VERSION = '1.1.0'
+$TAG     = 'v1.1.0'
 $ZIP_URLS = @(
-    "https://cdn.jsdelivr.net/gh/3698688050-pixel/workbuddy-powder-skill@main/dist/$EXPERT.zip",
-    "https://raw.githubusercontent.com/3698688050-pixel/workbuddy-powder-skill/main/dist/$EXPERT.zip"
+    "https://cdn.jsdelivr.net/gh/3698688050-pixel/workbuddy-powder-skill@$TAG/dist/$EXPERT.zip",
+    "https://raw.githubusercontent.com/3698688050-pixel/workbuddy-powder-skill/$TAG/dist/$EXPERT.zip"
 )
 
 Write-Host ""
