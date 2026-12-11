@@ -1,109 +1,97 @@
 # workbuddy-powder-skill
 
-粉体设备选型 Skill（2026-12-11 重构版）。
+粉体设备选型 Skill（2026-12-11）。
 
-这版不再用旧的“七步法硬推”，而是改成：
+**十维度打标签 → 三段式推理 → 案例校准，配一个内置可查数据库。**
 
-- **十维度打标签**
-- **三段式推理**（打标签 → 预分配族 → 定档）
-- **案例库 + 规则双引擎**
-- **显式权重**（相似度、排序、阈值全部写明）
+## 为什么不只是一份 markdown
 
-仓库目标不是做报价器，而是把已经验证过的**推理规则、推理权重、案例校准逻辑**打包成可复用 skill。
+选型失败的真正原因不是"流程不清"，是**参数不在**：物料真密度错 1 档，气流磨型号能错 3 档。
+
+所以这个 skill 除了规则文档，还打包了：
+
+- `db/engine-db.json` — 1281 条物料物性 / 517 条型号 / 17 族能力 / 9 台单机补丁（261 KB）
+- `references/materials-index.md` — 1281 条物料速查表（人读）
+- `references/judgment-table.md` — 判据总表，每条都对应一次实际错误
+- `references/anti-patterns.md` — 20 条反模式
+
+**agent 不用猜，去查。**
 
 ## 目录
 
 ```text
 powder-selector/
-├── SKILL.md
+├── SKILL.md                        执行流程 + 交付自检
+├── db/
+│   ├── engine-db.json              主数据库（261 KB）
+│   └── cases.json                  16 条案例（机器可读）
 └── references/
-    ├── selection-dimensions.md   十维度与三段式流程
-    ├── reasoning-weights.md      相似度权重、阈值、排序优先级
-    ├── selection-rules.md        当前生效的规则总表
-    ├── case-base.json            16 条工程确认案例（机器可读）
-    ├── cases.md                  案例摘要（人读）
-    ├── equipment-capability.md   设备族能力与排除表
-    ├── models.md                 型号库摘要
-    └── process-routes.md         工艺路线补充
+    ├── db-schema.md                字段说明 + 查询示例
+    ├── judgment-table.md           判据总表
+    ├── anti-patterns.md            20 条反模式
+    ├── lessons.md                  比能量 / 成本档 / 报价系数
+    ├── selection-dimensions.md     十维度 + 三段式详解
+    ├── reasoning-weights.md        相似度权重 / 排序优先级
+    ├── selection-rules.md          规则总表
+    ├── materials-index.md          物料速查（1281 条）
+    ├── case-base.json / cases.md   案例
+    ├── equipment-capability.md     族能力 + EO1~EO5
+    ├── models.md                   517 型号（人读）
+    └── process-routes.md           工艺路线
 ```
 
-## 当前框架
+## 十维度
 
-### 第一段：十维度打标签
-1. 物料类别
-2. 目标粒度与口径
-3. 产量与工况
-4. 密度
-5. 硬度
-6. 特殊物性
-7. 配置要求
-8. 原料状态
-9. 成本档
-10. 行业惯例与主力机型
+| # | 维度 | 数据源 |
+|---|---|---|
+| 1 | 物料类别 | `materials[x].cat` |
+| 2 | 目标粒度与口径（D50/D97/D99；原料 or 成品） | 客户 |
+| 3 | 产量与工况 | 客户 |
+| 4 | 密度（**真密度**） | `materials[x].den` |
+| 5 | 硬度（莫氏） | `materials[x].hard` |
+| 6 | 特殊物性（热敏/吸湿/易爆/粘/片状） | `materials[x].tags` |
+| 7 | 配置要求（惰性/防爆/GMP/陶瓷/无铁） | 客户 |
+| 8 | 原料状态（入料/含水/结块） | 客户 |
+| 9 | 成本档（tier 0~3） | `families[x].cost_tier` |
+| 10 | 行业惯例与主力机型 | 案例库 |
 
-### 第二段：预分配族
-- 类别定默认族
-- 粒度砍掉做不到的
-- 硬度砍掉超限的
-- 物性砍掉机理冲突的
-- 配置要求砍掉满足不了的
+## 三段式
 
-### 第三段：定档
-- 气流磨按 `den / 2.7` 做密度折算
-- 选 **cap_max 最小但能覆盖需求** 的型号
-- 同条件优先低成本档
-- 命中案例时，案例答案覆盖排序
+```text
+① 打标签    查库填 10 个维度，缺的标 unknown
+② 预分配族  类别 → 粒度 → 硬度 → 物性 → 配置，剩 3~5 个族
+③ 定档      密度折算 → 最小可覆盖型号 → 成本档 → 案例覆盖
+```
 
-## 盲测结果（16 条工程确认案例）
+## 盲测（16 条工程确认案例）
 
 | 模式 | 型号级 | 族级 |
 |---|---:|---:|
 | 纯规则（1~9 维） | 19% | 38% |
 | 全量（1~10 维） | 56% | 100% |
 
-结论很清楚：
+**规则负责"能不能"，案例负责"用哪个"。**
 
-- **规则负责“能不能”**
-- **案例决定“用哪个”**
-
-## 适用范围
-
-适合回答：
-- 这个物料该用什么设备
-- 某个产量该上多大型号
-- 粒度、产能、纯度、防爆这些约束会把哪些族排掉
-- 现有选型是否明显偏大、偏小、偏贵
-
-不适合：
-- 商务报价
-- 交期承诺
-- 非手册范围的定制结构设计
-
-## 数据来源
-
-- `powder-equipment-selector` 本地规则与案例库
-- `case-base.json` 16 条工程确认案例
-- `equipment-features.json` 的设备能力、成本档、单机补丁
-- 手册 docx 抽取的型号参数
+这个数字是**训练集成绩**。真实泛化请用留一法，不要当宣传数字。
 
 ## 安装
 
-### GitHub 安装
+GitHub：
 
 ```text
 https://github.com/3698688050-pixel/workbuddy-powder-skill
 ```
 
-### 手动导入
+手动：把 `powder-selector/` 整个目录复制到技能目录后重启宿主。
 
-把 `powder-selector/` 整个目录复制到技能目录后重启宿主。
+## 已知空白
 
-## 注意
+| 缺什么 | 影响 |
+|---|---|
+| CSM 四族手册无产能 | 按比能量估，误差可能 2 倍 |
+| 石臼磨无参数 | 湿法方案算不了账 |
+| 湿法超细设备（0.1~0.5 µm） | 手册产品线里没有 |
+| D100/D90 → D97 换算 | 靠经验 |
+| 案例库仅 16 条 | 新类别覆盖不到 |
 
-这个 skill 现在是**规则包 + 权重包 + 案例包**。
-
-如果后续规则更新，只要同步这几个文件：
-- `references/selection-dimensions.md`
-- `references/reasoning-weights.md`
-- `references/selection-rules.md`
-- `references/case-base.json`
+这些地方 skill 会明确说"手册没给"，不会编。
