@@ -137,6 +137,6 @@ if (Test-Path -LiteralPath $known) {
 }
 
 Write-Host ""
-Write-Host " Done. Launch WorkBuddy -> Expert Center -> My Experts -> Milller." -ForegroundColor Cyan
+Write-Host " Done. Launch WorkBuddy -> Expert Center -> My Experts -> Miller." -ForegroundColor Cyan
 Write-Host " Ask it: Sodium chloride, D50 7 um, 3.5 t/h - which mill?" -ForegroundColor DarkGray
 Write-Host ""
