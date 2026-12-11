@@ -85,14 +85,18 @@ cd powder-selector\engine
 | 文件 | 用途 |
 |---|---|
 | `engine/run.cmd` | **首选**：调引擎 |
-| `engine/data/` | 引擎数据（engine-db.json 是本目录的补充视图） |
-| `db/engine-db.json` | 供 agent 直接查的合并视图（含别名索引 1878 条、堆密度、比能量分档） |
-| `references/reasoning-chain.md` | 九题实战 + 九条规律 + 错点定位 |
+| `references/engine-notes.md` | **引擎能力 + 为什么会在某些题上「错」+ 怎么配合** |
+| `references/lab-case-log.md` | 九题实验室实测原始记录 |
+| `references/blind-test-report.md` | 盲测报告（含 0% 的解释） |
+| `references/data-provenance.md` | **实验室数据的性质**（为什么答案受库存影响） |
+| `references/cases-vs-rules.md` | 案例 vs 规则的对照实验 |
+| `references/reasoning-chain.md` | 九步决策树 + 九题错点定位 |
 | `references/anti-patterns.md` | 22 条反模式 |
 | `references/db-schema.md` | 字段定义 + 三条硬纪律 |
 | `references/judgment-table.md` | 判据总表 |
 | `references/lessons.md` | 比能量 / 成本档 / 报价系数 |
 | `references/materials-index.md` | 1281 物料速查 |
+| `db/engine-db.json` | 供 agent 直接查的合并视图（别名索引 1878 条） |
 
 ## 交付前自检
 
