@@ -2,18 +2,32 @@
 
 ## 第一件事：调引擎
 
-```powershell
-cd powder-selector\engine
+两种调用方式。**一次只问一个问题**用单条；**要对比、查参数、验证**用批量，一次进程处理多个查询（引擎单条 15ms，常驻后每条 0.2ms）。
 
-.\models.exe select --material 氯化钠 --d50 7 --cap 3.5
-.\models.exe select --material 三元材料 --d50 3.5 --cap 22 --trait nometal
-.\models.exe select --material 白炭黑 --d50 7 --cap 28
-.\models.exe find --d97 10 --cap 500
-.\models.exe get MQW06
-.\models.exe list --family 流化床气流磨
+```powershell
+$eng = "<skill根>/engine/models.exe"
+
+# 单条（进程启动 + 加载 ~15ms，一个问题时够用）
+& $eng select --material 氯化钠 --d50 7 --cap 3.5
+
+# 批量（一次启动，之后每条 ~0.2ms；输出用 \x1e 分隔，BEGIN/END 包住每次结果）
+@(
+  '["select","--material","氯化钠","--d50","7","--cap","3.5"]',
+  '["select","--material","三元材料","--d50","3.5","--cap","22","--trait","nometal"]',
+  '["get","MQW06"]'
+) | & $eng serve
 ```
 
-`run.cmd` 是包装（等价，需在本目录内调用）。
+什么时候用批量：
+
+| 场景 | 方式 |
+|---|---|
+| 客户问一句「X 物料 Y 粒度 Z 产量选什么」 | 单条 select |
+| 要交叉验证（选完再看能力相当的型号参数） | 批量：select + get + get |
+| 同时比较两个物料/两个产量 | 批量：2~4 条 select |
+| 查族里有哪些型号 | 单条 list |
+
+`run.cmd` 是单条包装（等价，需在本目录内调用）。
 **中文路径下的坑：`cmd /c run.cmd ...` 会丢参数，直接调 `models.exe` 更可靠。**
 
 **引擎（1.9 MB，零依赖，自包含 2.4 MB）会给你：**
